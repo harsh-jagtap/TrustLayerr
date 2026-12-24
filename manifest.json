@@ -1,0 +1,46 @@
+{
+  "name": "TrustLayerr — Your Tech Partner In Growth",
+  "short_name": "TrustLayerr",
+  "description": "Restaurant POS, catering management and retail billing software from Pune, plus Eera, the AI menu.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "background_color": "#EAE4D8",
+  "theme_color": "#F8FAFC",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Products",
+      "url": "/products/",
+      "description": "Restaurant, catering and retail software"
+    },
+    {
+      "name": "Contact",
+      "url": "/contact/",
+      "description": "Call, WhatsApp or email TrustLayerr"
+    }
+  ]
+}

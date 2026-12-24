@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TrustLayerr — You Didn't Start a Business To Do Data Entry</title>
+<meta name="description" content="TrustLayerr builds software for caterers, restaurants and distributors. Orders, stock, billing and revenue on one screen — plus Eera, the AI menu that reads the room."/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/framer-motion@11.11.17/dist/framer-motion.js"></script>
+<script>
+  /* framer-motion's UMD global name differs across builds — resolve defensively
+     so `window.Motion` is always the library, never undefined. */
+  window.Motion = window.FramerMotion || window.Motion || window.framerMotion;
+
+  /* Benign Framer Motion / React list-key warnings — filtered per spec. */
+  (function () {
+    var orig = console.error;
+    console.error = function () {
+      var first = arguments[0];
+      if (typeof first === "string" && /unique "key"|Each child in a list/.test(first)) return;
+      return orig.apply(console, arguments);
+    };
+  })();
+</script>
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          heading: ["'Instrument Serif'", "serif"],
+          body: ["Barlow", "sans-serif"]
+        },
+        borderRadius: { DEFAULT: "9999px" }
+      }
+    }
+  };
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #000; }
+  ::selection { background: rgba(255,255,255,.22); }
+
+  /* ── Liquid glass ─────────────────────────────────────────────── */
+  .liquid-glass {
+    background: rgba(255, 255, 255, 0.01);
+    background-blend-mode: luminosity;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: none;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+  }
+  .liquid-glass::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1.4px;
+    background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.45) 0%,
+      rgba(255, 255, 255, 0.15) 20%,
+      rgba(255, 255, 255, 0) 40%,
+      rgba(255, 255, 255, 0) 60%,
+      rgba(255, 255, 255, 0.15) 80%,
+      rgba(255, 255, 255, 0.45) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .liquid-glass-strong {
+    background: rgba(255, 255, 255, 0.01);
+    background-blend-mode: luminosity;
+    backdrop-filter: blur(50px);
+    -webkit-backdrop-filter: blur(50px);
+    border: none;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.05), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+    position: relative;
+    overflow: hidden;
+  }
+  .liquid-glass-strong::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1.4px;
+    background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(255, 255, 255, 0.2) 20%,
+      rgba(255, 255, 255, 0) 40%,
+      rgba(255, 255, 255, 0) 60%,
+      rgba(255, 255, 255, 0.2) 80%,
+      rgba(255, 255, 255, 0.5) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+</head>
+
+<body class="bg-black font-body antialiased">
+<div id="root"></div>
+
+<!-- ══════════════════════════  ICONS  ══════════════════════════ -->
+<script type="text/babel">
+const ArrowUpRight = ({ className = "h-4 w-4" }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M7 17L17 7" />
+    <path d="M7 7h10v10" />
+  </svg>
+);
+
+const Play = ({ className = "h-4 w-4" }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <polygon points="6 4 20 12 6 20 6 4" />
+  </svg>
+);
+
+const ClockIcon = () => (
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white">
+    <circle cx="12" cy="12" r="10" />
+    <polyline points="12 6 12 12 16 14" />
+  </svg>
+);
+
+const GlobeIcon = () => (
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="text-white">
+    <circle cx="12" cy="12" r="10" />
+    <line x1="2" y1="12" x2="22" y2="12" />
+    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+  </svg>
+);
+
+window.ArrowUpRight = ArrowUpRight;
+window.Play = Play;
+window.ClockIcon = ClockIcon;
+window.GlobeIcon = GlobeIcon;
+</script>
+
+<!-- ══════════════════════════  FADING VIDEO  ══════════════════════════ -->
+<script type="text/babel">
+const FADE_MS = 500;
+const FADE_OUT_LEAD = 0.55;
+
+function FadingVideo({ src, className, style }) {
+  const videoRef = React.useRef(null);
+  const rafRef = React.useRef(null);
+  const fadingOutRef = React.useRef(false);
+
+  React.useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    // Resumes from wherever the previous fade left off; cancels any in-flight rAF.
+    const fadeTo = (target, duration) => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      const start = parseFloat(video.style.opacity) || 0;
+      const delta = target - start;
+      const t0 = performance.now();
+      const step = (now) => {
+        const p = Math.min((now - t0) / duration, 1);
+        video.style.opacity = String(start + delta * p);
+        if (p < 1) rafRef.current = requestAnimationFrame(step);
+        else rafRef.current = null;
+      };
+      rafRef.current = requestAnimationFrame(step);
+    };
+
+    const safePlay = () => {
+      const p = video.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    };
+
+    const onLoadedData = () => {
+      video.style.opacity = "0";
+      safePlay();
+      fadeTo(1, FADE_MS);
+    };
+
+    const onTimeUpdate = () => {
+      const d = video.duration;
+      if (!d || !isFinite(d)) return;
+      const remaining = d - video.currentTime;
+      if (!fadingOutRef.current && remaining <= FADE_OUT_LEAD && remaining > 0) {
+        fadingOutRef.current = true;
+        fadeTo(0, FADE_MS);
+      }
+    };
+
+    const onEnded = () => {
+      video.style.opacity = "0";
+      setTimeout(() => {
+        video.currentTime = 0;
+        safePlay();
+        fadingOutRef.current = false;
+        fadeTo(1, FADE_MS);
+      }, 100);
+    };
+
+    video.addEventListener("loadeddata", onLoadedData);
+    video.addEventListener("timeupdate", onTimeUpdate);
+    video.addEventListener("ended", onEnded);
+    if (video.readyState >= 2) onLoadedData();
+
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      video.removeEventListener("loadeddata", onLoadedData);
+      video.removeEventListener("timeupdate", onTimeUpdate);
+      video.removeEventListener("ended", onEnded);
+    };
+  }, [src]);
+
+  return (
+    <video
+      ref={videoRef}
+      src={src}
+      autoPlay
+      muted
+      playsInline
+      preload="auto"
+      className={className}
+      style={{ opacity: 0, ...style }}
+    />
+  );
+}
+
+window.FadingVideo = FadingVideo;
+</script>
+
+<!-- ══════════════════════════  BLUR TEXT  ══════════════════════════ -->
+<script type="text/babel">
+const { motion } = window.Motion;
+
+function BlurText({ text, className, delay = 100 }) {
+  const ref = React.useRef(null);
+  const [inView, setInView] = React.useState(false);
+
+  React.useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          obs.disconnect();
+        }
+      },
+      { threshold: 0.1 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  const words = text.split(" ");
+  const stepDuration = 0.35;
+
+  return (
+    <p
+      ref={ref}
+      className={className}
+      style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", rowGap: "0.1em" }}
+    >
+      {words.map((word, i) => (
+        <motion.span
+          key={i}
+          initial={{ filter: "blur(10px)", opacity: 0, y: 50 }}
+          animate={
+            inView
+              ? {
+                  filter: ["blur(10px)", "blur(5px)", "blur(0px)"],
+                  opacity: [0, 0.5, 1],
+                  y: [50, -5, 0]
+                }
+              : {}
+          }
+          transition={{
+            duration: stepDuration * 2,
+            times: [0, 0.5, 1],
+            ease: "easeOut",
+            delay: (i * delay) / 1000
+          }}
+          // marginRight, not &nbsp; — tracking:-4px collapses a real space.
+          style={{ display: "inline-block", marginRight: "0.28em" }}
+        >
+          {word}
+        </motion.span>
+      ))}
+    </p>
+  );
+}
+
+window.BlurText = BlurText;
+</script>
+
+<!-- ══════════════════════════  NAVBAR  ══════════════════════════ -->
+<script type="text/babel">
+const { ArrowUpRight: NavArrow } = window;
+
+function Navbar() {
+  const links = [
+    { label: "Home", href: "#top" },
+    { label: "Products", href: "#products" },
+    { label: "Eera AI", href: "#eera" },
+    { label: "Why Us", href: "#why" },
+    { label: "Contact", href: "#contact" }
+  ];
+
+  return (
+    <nav className="fixed top-4 left-0 right-0 z-50 px-8 lg:px-16">
+      <div className="flex items-center justify-between">
+
+        {/* Logo */}
+        <a
+          href="#top"
+          className="liquid-glass rounded-full flex items-center justify-center shrink-0"
+          style={{ width: 48, height: 48 }}
+        >
+          <span className="font-heading italic text-white text-2xl leading-none">t</span>
+        </a>
+
+        {/* Center cluster — desktop only */}
+        <div className="hidden lg:flex items-center gap-3">
+          <div className="liquid-glass rounded-full flex items-center px-1.5 py-1.5">
+            {links.map((l) => (
+              <a
+                key={l.label}
+                href={l.href}
+                className="px-3 py-2 text-sm font-medium text-white/90 font-body rounded-full"
+              >
+                {l.label}
+              </a>
+            ))}
+          </div>
+          <a
+            href="#contact"
+            className="bg-white text-black rounded-full px-5 py-2.5 text-sm font-medium font-body
+                       flex items-center gap-1.5 whitespace-nowrap"
+          >
+            Book a Demo
+            <NavArrow className="h-4 w-4" />
+          </a>
+        </div>
+
+        {/* Mobile CTA */}
+        <a
+          href="#contact"
+          className="lg:hidden bg-white text-black rounded-full px-4 py-2 text-sm font-medium font-body
+                     flex items-center gap-1.5 whitespace-nowrap"
+        >
+          Book a Demo
+          <NavArrow className="h-4 w-4" />
+        </a>
+
+        {/* Spacer to balance the logo on desktop */}
+        <div className="hidden lg:block shrink-0" style={{ width: 48, height: 48 }} />
+      </div>
+    </nav>
+  );
+}
+
+window.Navbar = Navbar;
+</script>
+
+<!-- ══════════════════════════  HERO  ══════════════════════════ -->
+<script type="text/babel">
+const { motion: m1, useScroll, useTransform, useMotionTemplate, useSpring } = window.Motion;
+const { FadingVideo: HeroVideo, BlurText: HeroBlurText, Navbar: HeroNav,
+        ArrowUpRight: HeroArrow, Play: HeroPlay, ClockIcon, GlobeIcon } = window;
+
+/* Thin scroll-progress rail pinned to the very top of the page. */
+function ScrollProgress() {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 30, mass: 0.25 });
+  return (
+    <m1.div
+      className="fixed top-0 left-0 right-0 h-[2px] bg-white/70 origin-left z-[60] pointer-events-none"
+      style={{ scaleX }}
+    />
+  );
+}
+window.ScrollProgress = ScrollProgress;
+
+const rise = (delay) => ({
+  initial: { filter: "blur(10px)", opacity: 0, y: 20 },
+  animate: { filter: "blur(0px)", opacity: 1, y: 0 },
+  transition: { duration: 0.8, ease: "easeOut", delay }
+});
+
+function StatCard({ icon, value, label }) {
+  return (
+    <div className="liquid-glass rounded-[1.25rem] p-5 w-[160px] sm:w-[220px] flex flex-col justify-between">
+      <div>{icon}</div>
+      <div className="mt-8">
+        <div className="font-heading italic text-white text-4xl tracking-[-1px] leading-none">
+          {value}
+        </div>
+        <div className="text-xs text-white font-body font-light mt-2">{label}</div>
+      </div>
+    </div>
+  );
+}
+
+function Hero() {
+  const partners = ["Catering", "Restaurant", "Distributor", "Inventory", "Eera"];
+
+  const ref = React.useRef(null);
+  // 0 → 1 as the hero scrolls up and out of the viewport.
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+
+  // Video creeps down and pushes in — the frame keeps moving after the copy has gone.
+  const videoScale = useTransform(scrollYProgress, [0, 1], [1, 1.22]);
+  const videoY = useTransform(scrollYProgress, [0, 1], ["0%", "10%"]);
+
+  // Copy holds for the first quarter, then lifts, blurs and dissolves.
+  const contentY = useTransform(scrollYProgress, [0, 1], [0, 160]);
+  const contentOpacity = useTransform(scrollYProgress, [0, 0.25, 0.85], [1, 1, 0]);
+  const contentBlur = useTransform(scrollYProgress, [0, 0.25, 0.85], [0, 0, 14]);
+  const contentFilter = useMotionTemplate`blur(${contentBlur}px)`;
+
+  return (
+    <section
+      ref={ref}
+      id="top"
+      className="relative h-screen min-h-[760px] w-full overflow-hidden bg-black"
+    >
+      <m1.div className="absolute inset-0 z-0" style={{ scale: videoScale, y: videoY }}>
+        <HeroVideo
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260418_080021_d598092b-c4c2-4e53-8e46-94cf9064cd50.mp4"
+          className="absolute left-1/2 top-0 -translate-x-1/2 object-cover object-top"
+          style={{ width: "120%", height: "120%" }}
+        />
+      </m1.div>
+
+      <div className="relative z-10 flex flex-col h-full">
+        <HeroNav />
+
+        <m1.div
+          className="flex-1 flex flex-col min-h-0"
+          style={{ y: contentY, opacity: contentOpacity, filter: contentFilter }}
+        >
+
+        {/* Hero content */}
+        <div className="flex-1 flex flex-col items-center justify-center text-center pt-24 px-4">
+
+          <m1.div {...rise(0.4)}
+            className="liquid-glass rounded-full flex items-center gap-3 pr-3">
+            <span className="bg-white text-black rounded-full px-3 py-1 text-xs font-semibold font-body">
+              New
+            </span>
+            <span className="text-sm text-white/90 font-body">
+              Eera AI Menu — now live for restaurants
+            </span>
+          </m1.div>
+
+          <div className="mt-6">
+            <HeroBlurText
+              text="You Didn't Start a Business To Do Data Entry"
+              className="text-6xl md:text-7xl lg:text-[5.5rem] font-heading italic text-white
+                         leading-[0.8] max-w-2xl justify-center tracking-[-4px]"
+            />
+          </div>
+
+          <m1.p {...rise(0.8)}
+            className="mt-4 text-sm md:text-base text-white max-w-2xl font-body font-light leading-tight">
+            TrustLayerr builds powerful software that helps businesses of all sizes streamline their
+            operations, increase productivity and boost revenue — catering, restaurants and
+            distribution, all running on one screen.
+          </m1.p>
+
+          <m1.div {...rise(1.1)} className="flex items-center gap-6 mt-6">
+            <a
+              href="#contact"
+              className="liquid-glass-strong rounded-full px-5 py-2.5 text-sm font-medium text-white
+                         font-body flex items-center gap-2"
+            >
+              Get Started Today
+              <HeroArrow className="h-5 w-5" />
+            </a>
+            <a href="#eera" className="text-sm font-medium text-white font-body flex items-center gap-2">
+              See Eera Live
+              <HeroPlay className="h-4 w-4" />
+            </a>
+          </m1.div>
+
+          <m1.div {...rise(1.3)} className="flex items-stretch gap-4 mt-8">
+            <StatCard icon={<ClockIcon />} value="24/7" label="Cloud Uptime, Always On" />
+            <StatCard icon={<GlobeIcon />} value="3 in 1" label="Catering, Restaurant, Distribution" />
+          </m1.div>
+        </div>
+
+        {/* Partners */}
+        <m1.div {...rise(1.4)} className="flex flex-col items-center gap-4 pb-8 px-4">
+          <div className="liquid-glass rounded-full px-3.5 py-1 text-xs font-medium text-white font-body text-center">
+            Built in Pune for businesses across India
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-16">
+            {partners.map((p) => (
+              <span key={p} className="font-heading italic text-white text-2xl md:text-3xl tracking-tight">
+                {p}
+              </span>
+            ))}
+          </div>
+        </m1.div>
+        </m1.div>
+      </div>
+    </section>
+  );
+}
+
+window.Hero = Hero;
+</script>
+
+<!-- ══════════════════════════  PRODUCTS (CAPABILITIES)  ══════════════════════════ -->
+<script type="text/babel">
+const { FadingVideo: ProdVideo } = window;
+const { motion: mp, useScroll: useScrollP, useTransform: useTransformP } = window.Motion;
+
+/* Shared scroll-reveal for headings, cards and blocks. */
+const reveal = (delay = 0, y = 70) => ({
+  initial: { opacity: 0, y, filter: "blur(12px)" },
+  whileInView: { opacity: 1, y: 0, filter: "blur(0px)" },
+  viewport: { once: true, amount: 0.2 },
+  transition: { duration: 0.75, ease: "easeOut", delay }
+});
+window.reveal = reveal;
+
+const PRODUCTS = [
+  {
+    title: "Catering Software",
+    // Material Icons — event
+    icon: "M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z",
+    tags: ["Easy Booking", "Auto Material List", "Event Calendar", "Live Analytics"],
+    body: "Streamline your catering orders with comprehensive management software. Book orders with ease, schedule and monitor every event from the dashboard calendar, and skip making the material list entirely."
+  },
+  {
+    title: "Restaurant Software",
+    // Material Icons — restaurant
+    icon: "M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z",
+    tags: ["Effortless Billing", "Real-Time Stock", "One Dashboard", "Sales Reports"],
+    body: "Comprehensive sales, inventory and account management in one place. Effortless billing, fewer manual bookkeeping errors, and daily, weekly and monthly sales you can actually read."
+  },
+  {
+    title: "Distributor Software",
+    // Material Icons — local_shipping
+    icon: "M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z",
+    tags: ["Cash Flow Live", "Order Tracking", "Retailer Records", "Stock Control"],
+    body: "Streamlined stock management, sales tracking, order processing and revenue analysis. Monitor cash flow and order status in real time, and keep a record of every retailer you supply."
+  }
+];
+
+function ProductCard({ item }) {
+  return (
+    <div className="liquid-glass rounded-[1.25rem] p-6 min-h-[360px] h-full flex flex-col">
+      <div className="flex items-start justify-between gap-4">
+        <div
+          className="liquid-glass rounded-[0.75rem] flex items-center justify-center shrink-0"
+          style={{ width: 44, height: 44 }}
+        >
+          <svg className="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+            <path d={item.icon} />
+          </svg>
+        </div>
+        <div className="flex flex-wrap justify-end gap-1.5 max-w-[70%]">
+          {item.tags.map((t) => (
+            <span
+              key={t}
+              className="liquid-glass rounded-full px-3 py-1 text-[11px] text-white/90 font-body whitespace-nowrap"
+            >
+              {t}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <div className="flex-1" />
+
+      <div className="mt-6">
+        <h3 className="font-heading italic text-white text-3xl md:text-4xl tracking-[-1px] leading-none">
+          {item.title}
+        </h3>
+        <p className="mt-3 text-sm text-white/90 font-body font-light leading-snug max-w-[32ch]">
+          {item.body}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function Products() {
+  const ref = React.useRef(null);
+  // Runs the whole time the section is anywhere on screen.
+  const { scrollYProgress } = useScrollP({ target: ref, offset: ["start end", "end start"] });
+
+  // Video drifts against the scroll direction; the 1.25 scale hides the travel.
+  const videoY = useTransformP(scrollYProgress, [0, 1], ["-9%", "9%"]);
+
+  return (
+    <section
+      ref={ref}
+      id="products"
+      className="relative min-h-screen w-full overflow-hidden bg-black"
+    >
+      <mp.div className="absolute inset-0 z-0" style={{ y: videoY, scale: 1.25 }}>
+        <ProdVideo
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260418_094631_d30ab262-45ee-4b7d-99f3-5d5848c8ef13.mp4"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+      </mp.div>
+
+      <div className="relative z-10 px-8 md:px-16 lg:px-20 pt-24 pb-10 flex flex-col min-h-screen">
+        <div className="mb-auto">
+          <mp.p {...reveal(0, 30)} className="text-sm font-body text-white/80 mb-6">
+            // Products
+          </mp.p>
+          <mp.h2
+            {...reveal(0.1)}
+            className="font-heading italic text-white text-6xl md:text-7xl lg:text-[6rem] leading-[0.9] tracking-[-3px]"
+          >
+            Operations
+            <br />
+            evolved
+          </mp.h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16">
+          {PRODUCTS.map((p, i) => (
+            <mp.div key={p.title} {...reveal(i * 0.13)} className="h-full">
+              <ProductCard item={p} />
+            </mp.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+window.Products = Products;
+</script>
+
+<!-- ══════════════════════════  EERA — AI VIRTUAL MENU  ══════════════════════════ -->
+<script type="text/babel">
+const { motion: m2 } = window.Motion;
+
+const MOODS = {
+  date: {
+    label: "I'm on a date",
+    q: "I'm on a date",
+    a: "Say less. Something to share, something rich, something chocolate at the end.",
+    dishes: [
+      { e: "🍱", n: "Date Night", s: "Wagyu Burger + Truffle Fries + 2 Oreo Freakshakes", p: "₹1,999", t: "20 min" },
+      { e: "🍝", n: "Lobster Thermidor Pasta", s: "Fresh Maine lobster, gruyere cream, handmade fettuccine", p: "₹1,899", t: "25 min" },
+      { e: "🍰", n: "Chocolate Lava Cake", s: "Molten center, vanilla bean ice cream, raspberry coulis", p: "₹449", t: "10 min" }
+    ],
+    end: "Total ₹4,347 · ready in about 25 minutes. Want me to hold the dessert till later?"
+  },
+  spicy: {
+    label: "Something spicy",
+    q: "Something spicy",
+    a: "Heat, on a scale of pleasant to reckless. Start here:",
+    dishes: [
+      { e: "🍟", n: "Peri Peri Fries", s: "Crispy golden fries, signature peri peri seasoning", p: "₹249", t: "8 min" },
+      { e: "🍕", n: "Pepperoni Feast", s: "Double pepperoni, mozzarella, oregano, chili flakes", p: "₹799", t: "16 min" },
+      { e: "🌯", n: "Chicken Shawarma Wrap", s: "Marinated chicken, garlic sauce, pickles, fries inside", p: "₹399", t: "10 min" }
+    ],
+    end: "A Mango Lassi at ₹249 puts the fire out beautifully. Add it?"
+  },
+  budget: {
+    label: "Under ₹500",
+    q: "Under ₹500",
+    a: "Everything below ₹500 that people actually come back for:",
+    dishes: [
+      { e: "🍔", n: "Classic Smash Burger", s: "Double smash patties, american cheese, secret sauce", p: "₹499", t: "12 min" },
+      { e: "🌯", n: "Falafel Wrap", s: "Crispy falafel, tahini, salad, pickled turnips", p: "₹349", t: "10 min" },
+      { e: "🍟", n: "Peri Peri Fries", s: "Crispy golden fries, signature peri peri seasoning", p: "₹249", t: "8 min" }
+    ],
+    end: "Or the Burger Combo at ₹699 — burger, fries and a drink. Better value by ₹49."
+  },
+  popular: {
+    label: "Most popular?",
+    q: "What's most popular?",
+    a: "What everyone is craving right now, in order:",
+    dishes: [
+      { e: "🍔", n: "Wagyu Truffle Burger", s: "A5 Wagyu patty, black truffle aioli, aged cheddar", p: "₹1,299", t: "18 min" },
+      { e: "🍕", n: "Margherita Pizza", s: "San Marzano tomatoes, fresh mozzarella, basil", p: "₹599", t: "15 min" },
+      { e: "🥤", n: "Oreo Freakshake", s: "Creamy vanilla, oreo chunks, whipped cream", p: "₹399", t: "5 min" }
+    ],
+    end: "The Wagyu has outsold everything on the menu this month. It's not close."
+  },
+  veg: {
+    label: "Vegetarian picks",
+    q: "Vegetarian picks",
+    a: "The vegetarian side of the menu — none of it is an afterthought:",
+    dishes: [
+      { e: "🍝", n: "Truffle Mushroom Risotto", s: "Arborio rice, wild mushrooms, white truffle oil", p: "₹999", t: "22 min" },
+      { e: "🍕", n: "Quattro Formaggi", s: "Mozzarella, gorgonzola, parmesan, fontina, honey", p: "₹899", t: "17 min" },
+      { e: "🍔", n: "Portobello Mushroom Burger", s: "Grilled portobello, goat cheese, caramelized onions", p: "₹549", t: "15 min" }
+    ],
+    end: "Pizza Feast at ₹999 covers two people if you're sharing."
+  },
+  hurry: {
+    label: "I'm in a hurry",
+    q: "I'm in a hurry",
+    a: "Fastest things off the pass — all on your table inside 10 minutes:",
+    dishes: [
+      { e: "🥤", n: "Oreo Freakshake", s: "Creamy vanilla, oreo chunks, whipped cream", p: "₹399", t: "5 min" },
+      { e: "🍟", n: "Peri Peri Fries", s: "Crispy golden fries, signature peri peri seasoning", p: "₹249", t: "8 min" },
+      { e: "🌯", n: "Chicken Shawarma Wrap", s: "Marinated chicken, garlic sauce, pickles, fries inside", p: "₹399", t: "10 min" }
+    ],
+    end: "Kitchen has these three plated in 10. Skip the pizza today — 15 minutes minimum."
+  }
+};
+
+const EERA_POINTS = [
+  {
+    n: "01",
+    title: "Talks like a waiter, not a database",
+    body: "\"I'm on a date.\" \"Under ₹500.\" \"Something spicy.\" Eera reads intent — mood, budget, diet, time — and picks from your live menu."
+  },
+  {
+    n: "02",
+    title: "Upsells without being pushy",
+    body: "Chef picks, bestsellers, combos and desserts surface at the right moment. The ₹499 burger quietly becomes a ₹1,999 Date Night."
+  },
+  {
+    n: "03",
+    title: "Zero training, zero printing",
+    body: "Scan the QR, order, done. Change a price at 4 PM and every table sees it at 4:01. Plugged straight into TrustLayerr Restaurant."
+  }
+];
+
+function Eera() {
+  const [active, setActive] = React.useState("date");
+  const [stage, setStage] = React.useState(0); // 0 question · 1 typing · 2 reply+dishes · 3 closing
+  const timers = React.useRef([]);
+  const sectionRef = React.useRef(null);
+  const [started, setStarted] = React.useState(false);
+
+  const clearTimers = () => {
+    timers.current.forEach(clearTimeout);
+    timers.current = [];
+  };
+
+  const play = React.useCallback((key) => {
+    clearTimers();
+    setActive(key);
+    setStage(0);
+    timers.current.push(setTimeout(() => setStage(1), 450));
+    timers.current.push(setTimeout(() => setStage(2), 1400));
+    timers.current.push(setTimeout(() => setStage(3), 3000));
+  }, []);
+
+  React.useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting && !started) {
+          setStarted(true);
+          play("date");
+          obs.disconnect();
+        }
+      },
+      { threshold: 0.3 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [play, started]);
+
+  React.useEffect(() => clearTimers, []);
+
+  const mood = MOODS[active];
+
+  return (
+    <section
+      ref={sectionRef}
+      id="eera"
+      className="relative min-h-screen w-full overflow-hidden bg-black"
+    >
+      {/* Ambient depth — no video here, the glass carries the contrast */}
+      <div
+        className="absolute inset-0 z-0 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(900px circle at 15% 10%, rgba(255,255,255,0.09), transparent 60%)," +
+            "radial-gradient(700px circle at 85% 85%, rgba(255,255,255,0.06), transparent 60%)"
+        }}
+      />
+
+      <div className="relative z-10 px-8 md:px-16 lg:px-20 pt-24 pb-20 flex flex-col min-h-screen">
+        <div>
+          <m2.p {...reveal(0, 30)} className="text-sm font-body text-white/80 mb-6">
+            // Eera AI
+          </m2.p>
+          <m2.h2
+            {...reveal(0.1)}
+            className="font-heading italic text-white text-6xl md:text-7xl lg:text-[6rem] leading-[0.9] tracking-[-3px]"
+          >
+            Menus that
+            <br />
+            read the room
+          </m2.h2>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 mt-16 items-start">
+
+          {/* Left — narrative */}
+          <div>
+            <m2.p
+              {...reveal(0.15, 40)}
+              className="text-sm md:text-base text-white/90 font-body font-light leading-snug max-w-[46ch]"
+            >
+              The AI Virtual Menu Card is a QR menu with a brain. Guests don't scroll through thirty
+              dishes — they say what kind of night they're having, and Eera answers with the exact
+              three plates.
+            </m2.p>
+
+            <div className="flex flex-col gap-4 mt-8">
+              {EERA_POINTS.map((p, i) => (
+                <m2.div
+                  key={p.n}
+                  initial={{ opacity: 0, x: -40, filter: "blur(10px)" }}
+                  whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
+                  viewport={{ once: true, amount: 0.4 }}
+                  transition={{ duration: 0.7, ease: "easeOut", delay: i * 0.12 }}
+                  className="liquid-glass rounded-[1.25rem] p-5 flex gap-4"
+                >
+                  <span className="font-body text-xs text-white/60 pt-1 shrink-0">{p.n}</span>
+                  <div>
+                    <h3 className="font-heading italic text-white text-2xl tracking-[-1px] leading-none">
+                      {p.title}
+                    </h3>
+                    <p className="mt-2 text-sm text-white/90 font-body font-light leading-snug">
+                      {p.body}
+                    </p>
+                  </div>
+                </m2.div>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap gap-3 mt-8">
+              {[
+                ["30", "Live dishes"],
+                ["8", "Categories"],
+                ["16", "Mood prompts"],
+                ["0s", "Wait for a menu"]
+              ].map(([v, l], i) => (
+                <m2.div
+                  key={l}
+                  initial={{ opacity: 0, y: 30, scale: 0.94 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: true, amount: 0.5 }}
+                  transition={{ duration: 0.55, ease: "easeOut", delay: i * 0.09 }}
+                  className="liquid-glass rounded-[1.25rem] px-5 py-4"
+                >
+                  <div className="font-heading italic text-white text-3xl tracking-[-1px] leading-none">{v}</div>
+                  <div className="text-xs text-white font-body font-light mt-1.5">{l}</div>
+                </m2.div>
+              ))}
+            </div>
+          </div>
+
+          {/* Right — live demo */}
+          <m2.div
+            initial={{ opacity: 0, y: 60, scale: 0.97, filter: "blur(14px)" }}
+            whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.9, ease: "easeOut" }}
+            className="liquid-glass rounded-[1.25rem] p-6 flex flex-col min-h-[560px]"
+          >
+            <div className="flex items-center gap-3 pb-4">
+              <div
+                className="liquid-glass rounded-[0.75rem] flex items-center justify-center shrink-0"
+                style={{ width: 44, height: 44 }}
+              >
+                <span className="font-heading italic text-white text-lg leading-none">e</span>
+              </div>
+              <div>
+                <div className="font-heading italic text-white text-2xl tracking-[-1px] leading-none">
+                  Crazy Lovers
+                </div>
+                <div className="text-xs text-white/70 font-body font-light mt-1">
+                  Eera · AI concierge
+                </div>
+              </div>
+              <span className="liquid-glass rounded-full px-3 py-1 text-[11px] text-white/90 font-body ml-auto">
+                {stage >= 2 ? mood.dishes.length : 0} picked
+              </span>
+            </div>
+
+            <div className="flex-1 flex flex-col gap-3 py-4">
+              <m2.div
+                key={active + "-q"}
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.35, ease: "easeOut" }}
+                className="self-end bg-white text-black rounded-[1.25rem] px-4 py-2.5 text-sm font-body max-w-[85%]"
+              >
+                {mood.q}
+              </m2.div>
+
+              {stage === 1 && (
+                <div className="liquid-glass rounded-[1.25rem] px-4 py-3 self-start flex items-center gap-1.5">
+                  {[0, 1, 2].map((i) => (
+                    <m2.span
+                      key={i}
+                      className="block rounded-full bg-white/70"
+                      style={{ width: 6, height: 6 }}
+                      animate={{ opacity: [0.3, 1, 0.3], y: [0, -3, 0] }}
+                      transition={{ duration: 1.1, repeat: Infinity, delay: i * 0.18, ease: "easeInOut" }}
+                    />
+                  ))}
+                </div>
+              )}
+
+              {stage >= 2 && (
+                <m2.div
+                  key={active + "-a"}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, ease: "easeOut" }}
+                  className="liquid-glass rounded-[1.25rem] px-4 py-2.5 text-sm text-white/90 font-body font-light max-w-[90%] self-start"
+                >
+                  {mood.a}
+                </m2.div>
+              )}
+
+              {stage >= 2 &&
+                mood.dishes.map((d, i) => (
+                  <m2.div
+                    key={active + "-d" + i}
+                    initial={{ opacity: 0, y: 14, filter: "blur(6px)" }}
+                    animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    transition={{ duration: 0.45, ease: "easeOut", delay: i * 0.14 }}
+                    className="liquid-glass rounded-[1.25rem] p-4 flex items-center gap-4"
+                  >
+                    <span className="text-2xl shrink-0">{d.e}</span>
+                    <div className="min-w-0">
+                      <div className="font-heading italic text-white text-xl tracking-[-0.5px] leading-none">
+                        {d.n}
+                      </div>
+                      <div className="text-xs text-white/70 font-body font-light mt-1.5 leading-snug">
+                        {d.s}
+                      </div>
+                    </div>
+                    <div className="ml-auto text-right shrink-0">
+                      <div className="text-sm text-white font-body font-medium">{d.p}</div>
+                      <div className="text-[11px] text-white/60 font-body font-light mt-0.5">{d.t}</div>
+                    </div>
+                  </m2.div>
+                ))}
+
+              {stage >= 3 && (
+                <m2.div
+                  key={active + "-e"}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, ease: "easeOut" }}
+                  className="liquid-glass rounded-[1.25rem] px-4 py-2.5 text-sm text-white/90 font-body font-light max-w-[90%] self-start"
+                >
+                  {mood.end}
+                </m2.div>
+              )}
+            </div>
+
+            <div className="flex flex-wrap gap-2 pt-4">
+              {Object.entries(MOODS).map(([key, m]) => (
+                <button
+                  key={key}
+                  onClick={() => play(key)}
+                  className={
+                    "rounded-full px-3.5 py-1.5 text-[12px] font-body whitespace-nowrap " +
+                    (active === key
+                      ? "bg-white text-black font-medium"
+                      : "liquid-glass text-white/90")
+                  }
+                >
+                  {m.label}
+                </button>
+              ))}
+            </div>
+          </m2.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+window.Eera = Eera;
+</script>
+
+<!-- ══════════════════════════  WHY US + CONTACT  ══════════════════════════ -->
+<script type="text/babel">
+const { ArrowUpRight: FootArrow, reveal: revealC } = window;
+const { motion: mc } = window.Motion;
+
+const WHY = [
+  {
+    n: "01",
+    title: "Increase efficiency",
+    body: "Streamline your workflow with tools designed to save you time and enhance productivity — every single day."
+  },
+  {
+    n: "02",
+    title: "Cost-effective",
+    body: "Achieve great results without breaking the bank, thanks to affordable pricing plans built for Indian businesses."
+  },
+  {
+    n: "03",
+    title: "Expert support",
+    body: "Rely on our knowledgeable team to assist you every step of the way, ensuring success — not just installation."
+  }
+];
+
+function Closing() {
+  return (
+    <section id="why" className="relative w-full bg-black overflow-hidden">
+      <div
+        className="absolute inset-0 z-0 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(800px circle at 80% 0%, rgba(255,255,255,0.08), transparent 60%)"
+        }}
+      />
+
+      <div className="relative z-10 px-8 md:px-16 lg:px-20 pt-24 pb-10">
+        <mc.p {...revealC(0, 30)} className="text-sm font-body text-white/80 mb-6">
+          // Why TrustLayerr
+        </mc.p>
+        <mc.h2
+          {...revealC(0.1)}
+          className="font-heading italic text-white text-6xl md:text-7xl lg:text-[6rem] leading-[0.9] tracking-[-3px]"
+        >
+          Smart tech,
+          <br />
+          quiet business
+        </mc.h2>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16">
+          {WHY.map((w, i) => (
+            <mc.div
+              key={w.n}
+              {...revealC(i * 0.13)}
+              className="liquid-glass rounded-[1.25rem] p-6 min-h-[220px] flex flex-col"
+            >
+              <span className="text-xs text-white/60 font-body">{w.n}</span>
+              <div className="flex-1" />
+              <h3 className="font-heading italic text-white text-3xl md:text-4xl tracking-[-1px] leading-none">
+                {w.title}
+              </h3>
+              <p className="mt-3 text-sm text-white/90 font-body font-light leading-snug max-w-[32ch]">
+                {w.body}
+              </p>
+            </mc.div>
+          ))}
+        </div>
+
+        {/* Contact */}
+        <mc.div
+          id="contact"
+          {...revealC(0, 50)}
+          className="liquid-glass rounded-[1.25rem] p-8 md:p-12 mt-6 scroll-mt-24"
+        >
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10">
+            <div>
+              <h2 className="font-heading italic text-white text-5xl md:text-6xl lg:text-[4.5rem] leading-[0.9] tracking-[-3px]">
+                Request a demo.
+                <br />
+                Keep the software.
+              </h2>
+              <p className="mt-5 text-sm md:text-base text-white/90 font-body font-light leading-snug max-w-[52ch]">
+                Request a demo of any of our products today and see how they can help you streamline
+                your operations and boost revenue.
+              </p>
+              <div className="flex items-center gap-6 mt-7">
+                <a
+                  href="mailto:TrustLayerr25@gmail.com?subject=Demo%20request"
+                  className="liquid-glass-strong rounded-full px-5 py-2.5 text-sm font-medium text-white font-body flex items-center gap-2"
+                >
+                  Get Started Today
+                  <FootArrow className="h-5 w-5" />
+                </a>
+                <a href="tel:+919028848497" className="text-sm font-medium text-white font-body">
+                  +91 9028 8484 97
+                </a>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-2 lg:text-right shrink-0">
+              <span className="text-xs text-white/60 font-body">Pune, Maharashtra</span>
+              <a href="mailto:TrustLayerr25@gmail.com" className="text-sm text-white font-body">
+                TrustLayerr25@gmail.com
+              </a>
+              <a href="tel:+919028848497" className="text-sm text-white font-body">
+                +91 9028 8484 97
+              </a>
+            </div>
+          </div>
+        </mc.div>
+
+        {/* Footer */}
+        <footer className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pt-10 pb-4">
+          <span className="font-heading italic text-white text-3xl tracking-tight">TrustLayerr</span>
+          <p className="text-xs text-white/60 font-body">
+            Smart technology is the power behind modern business success.
+          </p>
+          <p className="text-xs text-white/60 font-body">
+            © 2026 TrustLayerr · All rights reserved
+          </p>
+        </footer>
+      </div>
+    </section>
+  );
+}
+
+window.Closing = Closing;
+</script>
+
+<!-- ══════════════════════════  APP  ══════════════════════════ -->
+<script type="text/babel">
+const { Hero, Products, Eera, Closing, ScrollProgress } = window;
+const { MotionConfig } = window.Motion;
+
+function App() {
+  // reducedMotion="user" honours the OS "reduce motion" setting automatically.
+  return (
+    <MotionConfig reducedMotion="user">
+      <ScrollProgress />
+      <main className="bg-black">
+        <Hero />
+        <Products />
+        <Eera />
+        <Closing />
+      </main>
+    </MotionConfig>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

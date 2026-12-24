@@ -1,0 +1,29 @@
+# TrustLayerr — https://trustlayerr.in/
+# Everything public is crawlable. The only exclusion is the local backup folder,
+# which should not be uploaded to the server in the first place.
+
+User-agent: *
+Allow: /
+Disallow: /backup%20files/
+
+# AI answer engines are welcome — being quotable is the point.
+# Remove a block below only if you decide to opt that crawler out.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://trustlayerr.in/sitemap.xml

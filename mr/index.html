@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="mr-IN" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<!-- Sets .js before any CSS is applied. Everything the reveal system
+     hides is scoped behind this class, so a visitor without working
+     JavaScript sees the full page instead of a blank one. -->
+<script>document.documentElement.className+=" js";</script>
+<!-- Title carries the categories people actually search, then the brand. The
+     old title was pure brand voice and contained no term anyone types. -->
+<title>पुण्यातील रेस्टॉरंट POS, केटरिंग आणि रिटेल सॉफ्टवेअर | TrustLayerr</title>
+<!-- Kept under ~160 chars so Google shows it whole rather than truncating mid-sentence. -->
+<meta name="description" content="पुण्यातून रेस्टॉरंट POS, केटरिंग आणि रिटेल बिलिंग सॉफ्टवेअर. ऑर्डर, स्टॉक, GST बिलिंग आणि रिपोर्ट एकाच स्क्रीनवर — सोबत Eera, AI मेन्यू."/>
+<meta name="author" content="TrustLayerr"/>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"/>
+<link rel="canonical" href="https://trustlayerr.in/mr/"/>
+<link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/"/>
+<link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/"/>
+<link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/"/>
+<link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/"/>
+
+<!-- Open Graph / Twitter: without these, sharing the link on WhatsApp — the
+     channel TrustLayerr sells marketing on — rendered a bare grey box. -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="TrustLayerr"/>
+<meta property="og:locale" content="mr_IN"/>
+<meta property="og:url" content="https://trustlayerr.in/mr/"/>
+<meta property="og:title" content="पुण्यातील रेस्टॉरंट POS, केटरिंग आणि रिटेल सॉफ्टवेअर | TrustLayerr"/>
+<meta property="og:description" content="Orders, stock, GST billing and reports on one screen — for restaurants, caterers and retailers. Plus Eera, the AI menu that sells for you."/>
+<meta property="og:image" content="https://trustlayerr.in/assets/img/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="TrustLayerr — तुमच्या वाढीतील तंत्रज्ञान भागीदार"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="पुण्यातील रेस्टॉरंट POS, केटरिंग आणि रिटेल सॉफ्टवेअर | TrustLayerr"/>
+<meta name="twitter:description" content="Orders, stock, GST billing and reports on one screen — for restaurants, caterers and retailers. Plus Eera, the AI menu that sells for you."/>
+<meta name="twitter:image" content="https://trustlayerr.in/assets/img/og-image.jpg"/>
+
+<!-- favicons: the "T" lifted off the logo. The full wordmark is unreadable
+     once it is 16px wide, so the monogram carries the brand at tab size. -->
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png"/>
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"/>
+<link rel="manifest" href="/manifest.json"/>
+<meta name="theme-color" content="#F8FAFC"/>
+
+<!-- Preloader styles live here, ahead of the webfont stylesheet, so the first
+     paint is the brand screen rather than a white flash waiting on Google. -->
+<link rel="preload" as="image" href="/assets/img/logo-mark.jpg"/>
+<style>
+  html.pl-on, html.pl-on body{overflow:hidden}
+  #pageload{
+    position:fixed;inset:0;z-index:9999;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+    background:#EAE4D8;                      /* the logo's own paper */
+    opacity:1;visibility:visible;
+    transition:opacity .6s cubic-bezier(.22,1,.36,1), visibility 0s .6s;
+  }
+  #pageload.done{opacity:0;visibility:hidden;pointer-events:none}
+  #pageload img{
+    width:min(62vw,330px);height:auto;display:block;
+    /* the mark is a crop of textured paper — feather it so its edge never
+       reads as a rectangle sitting on the flat background */
+    -webkit-mask-image:radial-gradient(120% 120% at 50% 50%,#000 58%,transparent 100%);
+            mask-image:radial-gradient(120% 120% at 50% 50%,#000 58%,transparent 100%);
+    animation:plBreathe 2.4s ease-in-out infinite;
+  }
+  .pl-bar{width:min(46vw,190px);height:2px;border-radius:2px;
+    background:rgba(62,62,57,.15);overflow:hidden}
+  .pl-bar i{display:block;height:100%;width:0;border-radius:2px;
+    background:#3E3E39;transition:width .4s cubic-bezier(.22,1,.36,1)}
+  @keyframes plBreathe{0%,100%{opacity:1}50%{opacity:.6}}
+  @media(prefers-reduced-motion:reduce){#pageload img{animation:none}}
+</style>
+
+<!-- self-hosted: no visitor IP reaches Google, and two fewer hosts to
+     resolve and handshake before any text can render -->
+<!-- the poster is what LCP measures on this page, so fetch it early -->
+<link rel="preload" as="image" href="/assets/video/hero-poster.jpg" fetchpriority="high"/>
+<link rel="preload" href="/assets/fonts/HankenGrotesk-400-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=6f7615ba"/>
+
+<link rel="stylesheet" href="/assets/css/styles.css?v=08cc4bb9"/>
+<!-- ══════════════  STRUCTURED DATA  ══════════════
+     One @graph so the entities cross-reference by @id instead of floating as
+     unrelated blobs — that is what lets a machine resolve "TrustLayerr" to a
+     single organisation rather than a string.
+
+     sameAs now carries the Instagram and Facebook profiles, which is the
+     main signal tying this brand to its accounts.
+
+     Deliberately NOT included, and why:
+       · streetAddress  — no postal address has been supplied; inventing one
+                          would poison NAP consistency everywhere it is copied.
+       · offers/price   — the pricing on record is indicative, not confirmed
+                          current. Publishing it as Offer markup states it as fact.
+       · aggregateRating — requires real, verifiable reviews. Fabricated review
+                          markup earns a manual penalty.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trustlayerr.in/#organization",
+      "name": "TrustLayerr",
+      "alternateName": "TrustLayerr IT Solutions",
+      "url": "https://trustlayerr.in/mr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://trustlayerr.in/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://trustlayerr.in/assets/img/og-image.jpg",
+      "slogan": "तुमच्या वाढीतील तंत्रज्ञान भागीदार",
+      "description": "TrustLayerr is an IT solutions and SaaS company helping small and medium businesses digitise and automate day-to-day operations, with ready-made software for restaurants, caterers and retailers alongside कस्टम सॉफ्टवेअर, websites, hosting and AI services.",
+      "email": "TrustLayerr25@gmail.com",
+      "telephone": "+91-90288-48497",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "संपर्कPoint",
+        "telephone": "+91-90288-48497",
+        "email": "TrustLayerr25@gmail.com",
+        "contactType": "sales",
+        "areaServed": "IN",
+        "availableLanguage": ["en", "hi", "mr"], "knowsLanguage": "mr-IN"
+      },
+      "founder": { "@id": "https://trustlayerr.in/#founder" },
+      "sameAs": [
+        "https://www.instagram.com/trustlayerr/",
+        "https://www.facebook.com/profile.php?id=61575499412275",
+        "https://www.linkedin.com/in/trustlayerr-undefined-106724431/"
+      ],
+      "knowsआमच्याविषयी": [
+        "रेस्टॉरंट POS सॉफ्टवेअर",
+        "केटरिंग व्यवस्थापन सॉफ्टवेअर",
+        "रिटेल POS सॉफ्टवेअर",
+        "AI व्हर्च्युअल मेन्यू",
+        "GST बिलिंग",
+        "इन्व्हेंटरी व्यवस्थापन",
+        "कस्टम सॉफ्टवेअर डेव्हलपमेंट",
+        "VPS होस्टिंग"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://trustlayerr.in/#website",
+      "url": "https://trustlayerr.in/mr/",
+      "name": "TrustLayerr",
+      "inLanguage": "mr-IN",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://trustlayerr.in/#localbusiness",
+      "name": "TrustLayerr",
+      "parentOrganization": { "@id": "https://trustlayerr.in/#organization" },
+      "url": "https://trustlayerr.in/mr/",
+      "telephone": "+91-90288-48497",
+      "email": "TrustLayerr25@gmail.com",
+      "priceRange": "₹₹",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Pune" },
+        { "@type": "State", "name": "Maharashtra" },
+        { "@type": "Country", "name": "India" }
+      ],
+      "serviceType": [
+        "Business management software",
+        "Point of sale systems",
+        "कस्टम सॉफ्टवेअर डेव्हलपमेंट",
+        "Website development",
+        "VPS hosting and deployment",
+        "WhatsApp and social media marketing"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustlayerr.in/products/catering-pos/#software",
+      "name": "TrustLayerr केटरिंग मॅनेजमेंट सॉफ्टवेअर",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Catering management",
+      "operatingSystem": "Web browser, Windows",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" },
+      "description": "Catering management software for order booking, customer history, stock control with monthly reports, GST billing and 80mm thermal printing, with monthly and yearly reports and Excel एक्सपोर्ट.",
+      "featureList": [
+        "ऑर्डर बुकिंग आणि ट्रॅकिंग",
+        "ग्राहक ऑर्डर इतिहास",
+        "मासिक रिपोर्टसह स्टॉक व्यवस्थापन",
+        "GST बिलिंग टॉगल",
+        "80mm थर्मल प्रिंटर सपोर्ट",
+        "मासिक आणि वार्षिक रिपोर्ट",
+        "Excel एक्सपोर्ट"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustlayerr.in/products/restaurant-pos/#software",
+      "name": "TrustLayerr Restaurant ERP",
+      "alternateName": "TrustLayerr रेस्टॉरंट POS",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Restaurant point of sale",
+      "operatingSystem": "Web browser, Windows",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" },
+      "description": "रेस्टॉरंट POS and lightweight ERP covering table and parcel orders, table sections, kitchen stock, vendor accounts, order history, analytics, GST toggles and 80mm printing.",
+      "featureList": [
+        "टेबल आणि पार्सल ऑर्डर",
+        "टेबल विभाग आणि स्थिती",
+        "किचन स्टॉक व्यवस्थापन",
+        "व्हेंडर खाती",
+        "ऑर्डर इतिहास",
+        "विक्री विश्लेषण",
+        "GST आणि कर टॉगल",
+        "80mm थर्मल प्रिंटिंग",
+        "थीम आणि प्रत्येक व्यवसायासाठी सेटिंग्ज"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustlayerr.in/products/retail-pos/#software",
+      "name": "TrustLayerr रिटेल POS",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Retail point of sale",
+      "operatingSystem": "Web browser, Windows",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" },
+      "description": "Retail point of sale for sales, inventory and billing, giving retail businesses one system for transactions and stock instead of manual registers and spreadsheets.",
+      "featureList": [
+        "पॉइंट ऑफ सेल बिलिंग",
+        "विक्री ट्रॅकिंग",
+        "इन्व्हेंटरी व्यवस्थापन",
+        "ऑर्डर प्रक्रिया",
+        "महसूल विश्लेषण"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustlayerr.in/products/eera-ai-menu/#software",
+      "name": "Eera — AI Virtual Menu Card",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "AI restaurant menu",
+      "operatingSystem": "Web browser",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" },
+      "description": "Eera is a QR menu with a brain. Instead of scrolling thirty dishes, a guest says what kind of night they are having — mood, budget, diet, time — and Eera answers with the exact three plates from the live menu. It upsells chef picks, combos and desserts at the right moment, needs no training or printing, and plugs straight into TrustLayerr Restaurant.",
+      "featureList": [
+        "मूड, बजेट, आहार आणि वेळेवरून पाहुण्याचा हेतू ओळखतो",
+        "लाइव्ह मेन्यूमधून पदार्थ सुचवतो",
+        "शेफची निवड, कॉम्बो आणि डेझर्टची हळुवार शिफारस",
+        "प्रत्येक टेबलवर तत्काळ किंमत अपडेट",
+        "कर्मचारी प्रशिक्षण नाही, मेन्यू छपाई नाही",
+        "TrustLayerr Restaurant शी जोडलेलं"
+      ],
+      "isRelatedTo": { "@id": "https://trustlayerr.in/products/restaurant-pos/#software" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://trustlayerr.in/#herofilm",
+      "name": "TrustLayerr - how the software fits together",
+      "description": "The animated film behind the TrustLayerr home page: orders, stock, billing and revenue moving through one connected system instead of separate ledgers.",
+      "thumbnailUrl": "https://trustlayerr.in/assets/video/hero-poster.jpg",
+      "contentUrl": "https://trustlayerr.in/assets/video/hero.mp4",
+      "uploadDate": "2026-08-27",
+      "duration": "PT10S",
+      "publisher": { "@id": "https://trustlayerr.in/#organization" },
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "Person",
+      "@id": "https://trustlayerr.in/#founder",
+      "name": "Harshwardhan A. Jagtap",
+      "jobTitle": "Founder",
+      "worksFor": { "@id": "https://trustlayerr.in/#organization" },
+      "knowsआमच्याविषयी": ["रेस्टॉरंट POS सॉफ्टवेअर","केटरिंग व्यवस्थापन सॉफ्टवेअर","रिटेल POS सॉफ्टवेअर","कस्टम सॉफ्टवेअर डेव्हलपमेंट","AI virtual menus"],
+      "sameAs": ["https://www.linkedin.com/in/trustlayerr-undefined-106724431/"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#top">मजकुराकडे जा</a>
+
+<!-- ══════════════  PAGE PRELOADER  ══════════════ -->
+<div id="pageload" role="status" aria-live="polite" aria-label="Loading TrustLayerr">
+  <img src="/assets/img/logo-mark.jpg" alt="TrustLayerr" width="600" height="183" decoding="async"/>
+  <div class="pl-bar"><i></i></div>
+</div>
+<noscript><style>#pageload{display:none}</style></noscript>
+<script>
+/* Runs here, above the hero script, so the 'hero:ready' listener is attached
+   before the hero can possibly fire it. */
+(function(){
+  const el=document.getElementById('pageload');
+  if(!el) return;
+  const root=document.documentElement, bar=el.querySelector('.pl-bar i');
+  root.classList.add('pl-on');
+
+  /* false → lift as soon as the hero has enough frames to play smoothly and the
+     fonts are in (the page is genuinely usable at that point).
+     true  → hold until every one of the 286 frames has decoded. Honest to the
+     letter, but that is ~18MB, so it can sit for a while on a poor connection. */
+  const WAIT_FOR_ALL_FRAMES = false;
+
+  const setBar=p=>{ if(bar) bar.style.width=Math.max(0,Math.min(100,p))+'%'; };
+  setBar(8);
+  document.addEventListener('hero:progress', e=>setBar(8+e.detail*0.92));
+
+  /* Resolve on the hero's own signal — but this script runs before #cine exists,
+     so also check at DOMContentLoaded whether there is a hero at all rather than
+     waiting on an event that can never arrive. */
+  const waitHero=(name,flag)=> new Promise(res=>{
+    if(window[flag]) return res();
+    document.addEventListener(name,()=>res(),{once:true});
+    document.addEventListener('DOMContentLoaded',()=>{
+      if(!document.getElementById('cine')) res();
+    },{once:true});
+  });
+
+  const hero  = WAIT_FOR_ALL_FRAMES
+      ? waitHero('hero:complete','__heroComplete')
+      : waitHero('hero:ready','__heroRevealed');
+  const fonts = document.fonts ? document.fonts.ready.catch(()=>{}) : Promise.resolve();
+  /* a stalled asset must never trap the visitor behind the splash */
+  const ceiling = new Promise(r=>setTimeout(r, 12000));
+
+  let settled=false;
+  Promise.race([ Promise.all([hero,fonts]), ceiling ]).then(()=>{
+    if(settled) return; settled=true;
+    setBar(100);
+    setTimeout(()=>{
+      el.classList.add('done');
+      root.classList.remove('pl-on');
+      setTimeout(()=>el.remove(), 700);
+    }, 240);
+  });
+})();
+</script>
+
+<div class="prog" id="prog"></div>
+
+<!-- ══════════════  NAV  ══════════════ -->
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="logo">TrustLayerr</a>
+    <nav class="nav-links">
+      <a href="/mr/products/">उत्पादने</a>
+      <a href="/mr/products/eera-ai-menu/">Eera AI</a>
+      <a href="/mr/services/">सेवा</a>
+      <a href="/mr/about/">आमच्याविषयी</a>
+      <a href="/mr/contact/">संपर्क</a>
+    </nav>    <div class="lang-switch">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Change language">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.5 9h17M3.5 15h17M12 3c2.5 2.5 3.6 5.7 3.6 9S14.5 18.5 12 21c-2.5-2.5-3.6-5.7-3.6-9S9.5 5.5 12 3z"/></svg>
+        <span>मराठी</span>
+      </button>
+      <ul class="lang-menu" id="langMenu" role="menu"><li role="none"><a role="menuitem" hreflang="en-IN" href="/">English</a></li><li role="none"><a role="menuitem" hreflang="mr-IN" href="/mr/" aria-current="true">मराठी</a></li><li role="none"><a role="menuitem" hreflang="hi-IN" href="/hi/">हिंदी</a></li></ul>
+    </div>
+    <a href="/mr/contact/" class="btn btn-primary">डेमो बुक करा <span class="arrow">→</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navSheet">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-sheet" id="navSheet">
+    <a href="/mr/products/">उत्पादने</a>
+    <a href="/mr/products/eera-ai-menu/">Eera AI</a>
+    <a href="/mr/services/">सेवा</a>
+    <a href="/mr/about/">आमच्याविषयी</a>
+    <a href="/mr/contact/">संपर्क</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ══════════════  CINEMATIC SCROLL HERO  ══════════════ -->
+<section class="cine" id="cine">
+  <div class="cine-stage">
+
+    <!-- Background plays on its own; only the copy above reacts to scroll.
+         poster paints instantly and is what LCP measures, so the hero has
+         something on screen long before the video is decodable. -->
+    <video class="cine-video" id="heroVid"
+           poster="/assets/video/hero-poster.jpg"
+           preload="auto" autoplay muted loop playsinline disablepictureinpicture
+           aria-hidden="true" tabindex="-1">
+      <source src="/assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <!-- Higher-quality tier. No src and preload="none" on purpose — it must not
+         compete with anything on first load. The script attaches the source only
+         once the page is idle, then cross-fades in at the same playhead. -->
+    <video class="cine-video cine-video-hq" id="heroVidHq"
+           preload="none" muted loop playsinline disablepictureinpicture
+           aria-hidden="true" tabindex="-1"></video>
+    <div class="cine-grade" aria-hidden="true"></div>
+    <div class="cine-tone" aria-hidden="true"></div>
+    <div class="cine-veil" aria-hidden="true"></div>
+
+    <div class="cine-copy">
+
+      <!-- 01 · the promise -->
+      <div class="stage stage-l on" data-from="0" data-to=".21">
+        <div class="wrap">
+          <div class="stage-copy">
+            <p class="eyebrow">पुणे, भारत · खऱ्या व्यवसायांसाठी सॉफ्टवेअर</p>
+            <h1 class="h1" style="margin:18px 0 18px">
+              तुम्ही व्यवसाय सुरू केला तो काही <span class="strike">डेटा एंट्री करण्यासाठी नाही</span>.
+            </h1>
+            <!-- The H1 is brand voice and worth keeping, but it contains no term
+                 anyone searches, and the canvas behind it is invisible to
+                 crawlers. This line states the plain subject once, for readers
+                 who need it and for machines that find nothing else. -->
+            <h2 class="hero-sub">
+              रेस्टॉरंट POS, केटरिंग व्यवस्थापन आणि रिटेल बिलिंग सॉफ्टवेअर — पुण्यात घडवलेलं.
+            </h2>
+            <div class="hero-cta" style="margin-top:28px">
+              <a href="#contact" class="btn btn-primary btn-lg">आजच सुरुवात करा <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 · the three layers -->
+      <div class="stage stage-l" data-from=".25" data-to=".45">
+        <div class="wrap">
+          <div class="stage-copy">
+            <p class="eyebrow">पडद्यामागे</p>
+            <h2 class="h2" style="margin:18px 0 20px">
+              प्रत्येक ऑर्डर, प्रत्येक जिन्नस,<br>प्रत्येक रुपया — <em style="font-style:normal;color:var(--blue)">एकत्र जोडलेलं</em>.
+            </h2>
+            <div class="layer-row">
+              <span class="layer-tag">विक्री</span>
+              <span class="layer-tag b">इन्व्हेंटरी</span>
+              <span class="layer-tag c">क्लाउड</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 · what it replaces -->
+      <div class="stage stage-l" data-from=".49" data-to=".70">
+        <div class="wrap">
+          <div class="stage-copy">
+            <p class="eyebrow">एकच स्क्रीन</p>
+            <p class="lead" style="font-size:clamp(1.25rem,2.4vw,1.9rem);color:var(--navy);font-family:'Hanken Grotesk',sans-serif;font-weight:600;line-height:1.35;margin-top:16px">
+              वह्या, WhatsApp वरचे ऑर्डरचे धागे आणि सहा स्प्रेडशीट यांची जागा TrustLayerr घेतं
+              आणि एकच स्क्रीन चालवते
+              <span class="rotator">
+                <span>केटरिंग.</span><span>रेस्टॉरंट.</span><span>वितरण.</span><span>तुमचा दिवस.</span>
+              </span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 · the brand resolve (title is baked into the film) -->
+      <div class="stage stage-b" data-from=".81" data-to="1.01">
+        <div class="wrap">
+          <p class="eyebrow muted">तुमचा व्यवसाय ज्या थरावर चालतो तो</p>
+          <div class="hero-cta" style="margin-top:20px">
+            <a href="#contact" class="btn btn-primary btn-lg">आजच सुरुवात करा <span class="arrow">→</span></a>
+            <a href="#eera" class="btn btn-ghost btn-lg">AI मेन्यू पाहा</a>
+          </div>
+          <div class="hero-meta" style="max-width:640px;margin-left:auto;margin-right:auto">
+            <div><b>3</b> तयार प्रॉडक्ट</div>
+            <div><b>24/7</b> क्लाउड अपटाइम</div>
+            <div><b>1</b> सगळ्यासाठी स्क्रीन</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cine-cue"><span>स्क्रोल</span><i></i></div>
+
+    <div class="cine-load" id="cineLoad">
+      <p>थर लोड होतोय</p>
+      <div class="bar"><i id="cineBar"></i></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════  HANDOFF — render becomes the real product  ══════════════ -->
+<section class="handoff">
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+  <div class="wrap">
+
+    <div class="handoff-head">
+      <p class="eyebrow rv">आणि नेहमीच्या मंगळवारी</p>
+      <h2 class="h2 rv" style="--d:80ms;margin:16px 0 18px">ते फक्त असं दिसतं.</h2>
+      <p class="lead rv" style="--d:160ms">ऑर्डर, स्टॉक, बिलिंग आणि महसुलासाठी एकच स्क्रीन — काउंटरवर उघडी, स्वतःच अपडेट होणारी.</p>
+    </div>
+
+    <div class="handoff-dash rv-s" style="--d:240ms">
+      <div class="dash">
+        <div class="dash-top">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="dash-tag live">लाइव्ह · आज</div>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi">
+            <small>महसूल</small>
+            <b>₹<span class="count" data-to="248500" data-fmt="in">0</span></b>
+            <span class="up">▲ 12.7%</span>
+          </div>
+          <div class="kpi">
+            <small>ऑर्डर</small>
+            <b><span class="count" data-to="163">0</span></b>
+            <span class="up">▲ 23%</span>
+          </div>
+          <div class="kpi">
+            <small>स्टॉक ठीक</small>
+            <b><span class="count" data-to="98">0</span>%</b>
+            <span class="up">▲ 4 वस्तू</span>
+          </div>
+        </div>
+
+        <div class="chart" id="chart">
+          <i style="--i:0" data-h="38"></i><i style="--i:1" data-h="55"></i>
+          <i style="--i:2" data-h="42"></i><i style="--i:3" data-h="70"></i>
+          <i style="--i:4" data-h="58"></i><i style="--i:5" data-h="88"></i>
+          <i style="--i:6" data-h="64"></i><i class="tall" style="--i:7" data-h="100"></i>
+          <i style="--i:8" data-h="72"></i><i style="--i:9" data-h="80"></i>
+        </div>
+
+        <div class="tickets">
+          <div class="ticket"><b>#1042</b> लग्न · 240 प्लेट <span class="pill">निश्चित</span></div>
+          <div class="ticket"><b>#1043</b> रिटेलर रीस्टॉक · 18 SKU <span class="pill green">रवाना</span></div>
+        </div>
+      </div>
+
+      <div class="chip-float one"><span>📉</span> हाताने हिशेब शून्य</div>
+      <div class="chip-float two"><span>⚡</span> रिअल-टाइम स्टॉक</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════  MARQUEE  ══════════════ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>केटरिंग सॉफ्टवेअर</span><span>रेस्टॉरंट बिलिंग</span><span>रिटेल POS</span>
+    <span>रिअल-टाइम इन्व्हेंटरी</span><span>विक्री विश्लेषण</span><span>Eera AI मेन्यू</span>
+    <span>24/7 क्लाउड होस्टेड</span><span>तज्ज्ञांचा सपोर्ट</span>
+    <span>केटरिंग सॉफ्टवेअर</span><span>रेस्टॉरंट बिलिंग</span><span>रिटेल POS</span>
+    <span>रिअल-टाइम इन्व्हेंटरी</span><span>विक्री विश्लेषण</span><span>Eera AI मेन्यू</span>
+    <span>24/7 क्लाउड होस्टेड</span><span>तज्ज्ञांचा सपोर्ट</span>
+  </div>
+</div>
+
+<!-- ══════════════  WHAT WE DO  ══════════════ -->
+<section class="sec" id="what">
+  <div class="wrap">
+    <div style="max-width:640px;margin-bottom:56px">
+      <p class="eyebrow rv">आम्ही काय करतो</p>
+      <h2 class="h2 rv" style="--d:80ms;margin:16px 0 18px">तीन थर.<br>एक शांत व्यवसाय.</h2>
+      <p class="lead rv" style="--d:160ms">
+        सर्व आकाराच्या व्यवसायांना कामकाज सुरळीत करायला मदत करणारं सक्षम सॉफ्टवेअर आम्ही बांधतो,
+        उत्पादकता वाढवतं आणि महसूल वाढवतं. जड शब्द नाहीत. 40 पानी मॅन्युअल नाही.
+      </p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card tilt rv" style="--d:0ms">
+        <span class="num">01</span>
+        <div class="ico">📈</div>
+        <h3 class="h3">विक्री</h3>
+        <p>लीड सांभाळा, प्रगती पाहा आणि डील लवकर बंद करा. तुमचा विक्री वर्कफ्लो, कंटाळवाणा वाटेल इतका सोपा — नेमकं तेच अपेक्षित आहे.</p>
+      </div>
+      <div class="card tilt rv" style="--d:110ms">
+        <span class="num">02</span>
+        <div class="ico">📦</div>
+        <h3 class="h3">इन्व्हेंटरी</h3>
+        <p>स्टॉक पातळी योग्य ठेवा, मालमत्ता ट्रॅक करा आणि पुरवठा साखळी सुरळीत ठेवा. काय संपत आलंय हे ग्राहकाच्या आधी तुम्हाला कळू द्या.</p>
+      </div>
+      <div class="card tilt rv" style="--d:220ms">
+        <span class="num">03</span>
+        <div class="ico">☁️</div>
+        <h3 class="h3">क्लाउड</h3>
+        <p>सुरक्षित, वेगवान सर्व्हर तुमचा व्यवसाय 24/7 चालू ठेवतात — जलद, भरवशाचे आणि वाढीसाठी बांधलेले. कुठूनही उघडा.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════  PRODUCTS  ══════════════ -->
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" id="products">
+  <div class="wrap sec">
+
+    <div style="max-width:660px;margin-bottom:20px">
+      <p class="eyebrow rv">आमची उत्पादने</p>
+      <h2 class="h2 rv" style="--d:80ms;margin:16px 0 18px">पुरेपूर फायदा घ्या<br>आमच्या सॉफ्टवेअरचा.</h2>
+      <p class="lead rv" style="--d:160ms">
+        तुमच्या व्यवसायाच्या आकाराचं ते निवडा. तुम्ही जे निवडाल, आमची तज्ज्ञांची टीम
+        फोनच्या दुसऱ्या टोकाला असतेच.
+      </p>
+    </div>
+
+    <!-- Catering -->
+    <div class="prod">
+      <div class="p-media rv-l">
+        <div class="panel">
+          <div class="panel-head"><b>इव्हेंट कॅलेंडर</b><span class="dash-tag">मार्च</span></div>
+          <div class="cal">
+            <i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i>
+            <i>1</i><i class="soft">2</i><i>3</i><i>4</i><i class="on">5</i><i>6</i><i>7</i>
+            <i>8</i><i>9</i><i class="on">10</i><i>11</i><i class="soft">12</i><i>13</i><i>14</i>
+            <i class="soft">15</i><i>16</i><i>17</i><i class="on">18</i><i>19</i><i>20</i><i>21</i>
+          </div>
+          <div style="margin-top:16px">
+            <div class="row" style="border-top:1px solid var(--line)"><b>शर्मा संगीत</b> · 320 प्लेट <span class="r">₹4.8L</span></div>
+            <div class="row"><b>कॉर्पोरेट लंच</b> · 90 प्लेट <span class="r">₹72K</span></div>
+            <div class="row"><b>स्वयंचलित मटेरियल यादी</b> · 46 वस्तू <span class="r" style="color:var(--blue)">तयार</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv-r">
+        <p class="p-kicker">01 — केटरिंग</p>
+        <h3 class="p-title">ऑर्डर बुक करा.<br>यादी आपोआप लिहिली जाते.</h3>
+        <p class="p-line">पहिल्या चौकशीपासून शेवटच्या प्लेटपर्यंत — सर्वसमावेशक व्यवस्थापन सॉफ्टवेअरने तुमच्या केटरिंग ऑर्डर सुरळीत करा.</p>
+        <div class="feats">
+          <div class="feat"><i>✓</i> सहजपणे ऑर्डर बुक करा</div>
+          <div class="feat"><i>✓</i> भक्कम रिपोर्टिंग आणि विश्लेषण सुविधा</div>
+          <div class="feat"><i>✓</i> डॅशबोर्ड कॅलेंडरमधून इव्हेंट पाहा, वेळापत्रक ठरवा आणि लक्ष ठेवा</div>
+          <div class="feat"><i>✓</i> प्रत्येक ऑर्डरसाठी मटेरियल यादी हाताने बनवण्याचं काम वाचवा</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Restaurant -->
+    <div class="prod rev">
+      <div class="p-media rv-r">
+        <div class="panel">
+          <div class="panel-head"><b>आजचा काउंटर</b><span class="dash-tag live">लाइव्ह</span></div>
+          <div class="donut-wrap">
+            <div class="donut">
+              <svg width="130" height="130" viewBox="0 0 130 130">
+                <circle class="bg" cx="65" cy="65" r="50"></circle>
+                <circle class="fg" cx="65" cy="65" r="50" data-off="72"></circle>
+              </svg>
+            </div>
+            <div class="donut-lbl">77%</div>
+          </div>
+          <div class="row" style="border-top:1px solid var(--line)"><b>डाइन-इन</b><div class="bar"><i style="--i:0" data-w="77"></i></div><span class="r">₹1.4L</span></div>
+          <div class="row"><b>डिलिव्हरी</b><div class="bar"><i style="--i:1" data-w="52"></i></div><span class="r">₹94K</span></div>
+          <div class="row"><b>स्टॉक सूचना</b><div class="bar"><i style="--i:2" data-w="14"></i></div><span class="r" style="color:var(--orange)">2 कमी</span></div>
+        </div>
+      </div>
+      <div class="rv-l">
+        <p class="p-kicker">02 — रेस्टॉरंट</p>
+        <h3 class="p-title">सेकंदात बिलिंग.<br>कधीही खोटं न सांगणारे हिशेब.</h3>
+        <p class="p-line">सर्वसमावेशक विक्री, इन्व्हेंटरी आणि खाते व्यवस्थापन उपायांनी तुमचं कामकाज सुरळीत करा.</p>
+        <div class="feats">
+          <div class="feat"><i>✓</i> सहज बिलिंग</div>
+          <div class="feat"><i>✓</i> पाहा, सांभाळा &amp; आणि सगळ्याचं विश्लेषण एकाच ठिकाणी करा</div>
+          <div class="feat"><i>✓</i> हाताने हिशेब ठेवण्यातल्या चुका कमी करा</div>
+          <div class="feat"><i>✓</i> दैनिक, साप्ताहिक &amp; आणि मासिक विक्रीवर लक्ष ठेवा</div>
+          <div class="feat"><i>✓</i> रिअल-टाइम स्टॉक ट्रॅकिंग</div>
+          <div class="feat"><i>✓</i> कामकाजाची कार्यक्षमता वाढवा</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- रिटेल POS (formerly Distributor POS) -->
+    <div class="prod">
+      <div class="p-media rv-l">
+        <div class="panel">
+          <div class="panel-head"><b>रोख प्रवाह</b><span class="dash-tag">रिअल-टाइम</span></div>
+          <div class="chart" style="height:92px">
+            <i style="--i:0" data-h="45"></i><i style="--i:1" data-h="62"></i><i style="--i:2" data-h="50"></i>
+            <i style="--i:3" data-h="78"></i><i class="tall" style="--i:4" data-h="96"></i><i style="--i:5" data-h="68"></i>
+            <i style="--i:6" data-h="84"></i><i style="--i:7" data-h="58"></i>
+          </div>
+          <div class="row" style="border-top:1px solid var(--line)"><b>रिटेलर</b> · सुरू <span class="r">128</span></div>
+          <div class="row"><b>वाटेत असलेल्या ऑर्डर</b> <span class="r" style="color:var(--blue)">31</span></div>
+          <div class="row"><b>येणी</b> <span class="r">₹6.2L</span></div>
+        </div>
+      </div>
+      <div class="rv-r">
+        <p class="p-kicker">03 — रिटेल POS</p>
+        <h3 class="p-title">प्रत्येक रिटेलर.<br>प्रत्येक रुपया. नोंदीत.</h3>
+        <p class="p-line">सुरळीत स्टॉक व्यवस्थापन, विक्री ट्रॅकिंग, ऑर्डर प्रक्रिया आणि महसूल विश्लेषणासाठी रिटेल POS सॉफ्टवेअर — रजिस्टर आणि स्प्रेडशीट आता पुरेसे न राहिलेल्या दुकाने, घाऊक विक्रेते आणि वितरकांसाठी बांधलेलं.</p>
+        <div class="feats">
+          <div class="feat"><i>✓</i> रोख प्रवाहावर रिअल-टाइम लक्ष ठेवा</div>
+          <div class="feat"><i>✓</i> ऑर्डरची स्थिती रिअल-टाइम पाहा</div>
+          <div class="feat"><i>✓</i> रिअल-टाइम इन्व्हेंटरी ट्रॅकिंग</div>
+          <div class="feat"><i>✓</i> प्रत्येक रिटेलरच्या नोंदी ठेवा</div>
+          <div class="feat"><i>✓</i> खाती, ऑर्डर &amp; आणि स्टॉक एकाच ठिकाणाहून सांभाळा</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════  EERA — AI VIRTUAL MENU  ══════════════ -->
+<section class="dark sec" id="eera">
+  <div class="noise"></div>
+  <div class="wrap">
+    <div class="eera-grid">
+
+      <div class="rv-l">
+        <p class="eyebrow">नवीन · Eera AI</p>
+        <h2 class="h2" style="margin:16px 0 20px;color:#fff">
+          तुमच्या मेन्यूला आत्ताच<br>कळू लागलंय <em style="font-style:normal;color:#FBBF24">वातावरण वाचायला</em>.
+        </h2>
+        <p class="lead" style="max-width:46ch">
+          The AI Virtual Menu Card is a QR menu with a brain. Guests don't scroll through 30 dishes —
+          ते फक्त सांगतात की आजची संध्याकाळ कशी आहे, आणि Eera नेमके तीन पदार्थ सुचवतो.
+        </p>
+
+        <div class="eera-points">
+          <div class="pt">
+            <span class="n">01</span>
+            <div><b>डेटाबेससारखं नाही, वेटरसारखं बोलतो</b>
+            <p>"मी डेटवर आहे." "₹500 च्या आत." "काहीतरी झणझणीत." Eera reads intent — mood, budget, diet, time — and picks from your live menu.</p></div>
+          </div>
+          <div class="pt">
+            <span class="n">02</span>
+            <div><b>मागे न लागता जास्तीचं विकतो</b>
+            <p>शेफची निवड, बेस्टसेलर, कॉम्बो आणि डेझर्ट योग्य त्या क्षणी समोर येतात. ₹499 चा बर्गर हळूच ₹1,999 चा डेट नाइट होतो.</p></div>
+          </div>
+          <div class="pt">
+            <span class="n">03</span>
+            <div><b>प्रशिक्षण शून्य, छपाई शून्य</b>
+            <p>QR स्कॅन करा, ऑर्डर द्या, झालं. संध्याकाळी 4 वाजता किंमत बदला आणि 4:01 ला प्रत्येक टेबलवर ती दिसते. थेट TrustLayerr Restaurant ला जोडलेलं.</p></div>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat"><b>30</b><small>लाइव्ह पदार्थ</small></div>
+          <div class="stat"><b>8</b><small>श्रेणी</small></div>
+          <div class="stat"><b>16</b><small>मूड प्रॉम्प्ट</small></div>
+          <div class="stat"><b>0s</b><small>मेन्यूची वाट</small></div>
+        </div>
+      </div>
+
+      <!-- Interactive phone -->
+      <div class="rv-r">
+        <div class="phone">
+          <div class="phone-in">
+            <div class="eera-head">
+              <div class="eera-av">CL</div>
+              <div>
+                <b>Crazy Lovers</b>
+                <small>Eera · AI कन्सिअर्ज</small>
+              </div>
+              <div class="cart">🛒 <span id="cartN">0</span></div>
+            </div>
+
+            <div class="stream" id="stream"></div>
+
+            <div class="moods" id="moods">
+              <button class="mood" data-k="date">मी डेटवर आहे</button>
+              <button class="mood" data-k="spicy">काहीतरी झणझणीत</button>
+              <button class="mood" data-k="budget">₹500 च्या आत</button>
+              <button class="mood" data-k="popular">सर्वात लोकप्रिय?</button>
+              <button class="mood" data-k="veg">शाकाहारी निवड</button>
+              <button class="mood" data-k="hurry">मला घाई आहे</button>
+            </div>
+          </div>
+        </div>
+        <p class="muted" style="text-align:center;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;margin-top:16px">
+          ↑ एक मूड निवडा — हे लाइव्ह आहे
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════  WHY US  ══════════════ -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div style="max-width:600px;margin-bottom:48px">
+      <p class="eyebrow rv">TrustLayerr का</p>
+      <h2 class="h2 rv" style="--d:80ms;margin:16px 0 18px">स्मार्ट तंत्रज्ञान हीच आधुनिक व्यवसायाच्या यशामागची खरी ताकद आहे.</h2>
+    </div>
+
+    <div class="why rv-s">
+      <div class="why-cell">
+        <span class="k">01</span>
+        <b>कार्यक्षमता वाढवा</b>
+        <p>वेळ वाचवण्यासाठी आणि उत्पादकता वाढवण्यासाठी बनवलेल्या साधनांनी तुमचा वर्कफ्लो सुरळीत करा — रोजच्या रोज.</p>
+      </div>
+      <div class="why-cell">
+        <span class="k">02</span>
+        <b>किफायतशीर</b>
+        <p>भारतीय व्यवसायांसाठी बनवलेल्या परवडणाऱ्या किंमत योजनांमुळे खिसा रिकामा न करता उत्तम परिणाम मिळवा.</p>
+      </div>
+      <div class="why-cell">
+        <span class="k">03</span>
+        <b>तज्ज्ञांचा सपोर्ट</b>
+        <p>प्रत्येक टप्प्यावर मदत करणाऱ्या आमच्या जाणकार टीमवर विसंबा — नुसतं इन्स्टॉलेशन नव्हे, यश मिळवून देणारी.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════  FAQ  ══════════════
+     Real pre-sales questions, each answered in the first sentence. Two jobs:
+     it is the format generative engines quote from, and it lifts the site off
+     ~930 words of copy. Kept visible on purpose — FAQ schema describing text a
+     visitor cannot see is against Google's guidelines. -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <p class="eyebrow rv">आम्हाला विचारले जाणारे प्रश्न</p>
+    <h2 class="h2 rv" style="--d:80ms;margin:18px 0 8px">डेमो बुक करण्याआधी</h2>
+    <p class="rv" style="--d:120ms;color:var(--slate);max-width:60ch;margin-bottom:38px">
+      रेस्टॉरंट, केटरिंग आणि रिटेल मालक आम्हाला सर्वाधिक विचारतात त्या गोष्टी.
+    </p>
+
+    <div class="faq-list">
+      <details class="faq-item rv" style="--d:160ms">
+        <summary>TrustLayerr नेमकं काय करतं?</summary>
+        <p>TrustLayerr लहान आणि मध्यम व्यवसायांसाठी सॉफ्टवेअर बांधतं — रेस्टॉरंट, केटरिंग कंपन्या आणि रिटेलरसाठी तयार सिस्टीम, तसंच कस्टम सॉफ्टवेअर, वेबसाइट, होस्टिंग आणि AI सेवा. उद्देश एकच: कागदी नोंदी, हाताने केलेली गणितं आणि विखुरलेल्या Excel फाइल्स यांच्याऐवजी ऑर्डर, स्टॉक, बिलिंग आणि महसूल ठेवणारी एकच स्क्रीन.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:180ms">
+        <summary>हे सॉफ्टवेअर कोणत्या व्यवसायांसाठी बांधलं आहे?</summary>
+        <p>तीन प्रॉडक्ट, प्रत्येक सर्वसाधारण ERP नसून एका व्यवसाय प्रकाराभोवती घडवलेलं. <strong>केटरिंग मॅनेजमेंट सॉफ्टवेअर</strong> केटरिंग आणि इव्हेंट फूड व्यवसायांसाठी. <strong>रेस्टॉरंट ERP / रेस्टॉरंट POS</strong> टेबल, पार्सल ऑर्डर आणि स्टॉक ठेवायचं किचन असलेल्या रेस्टॉरंटसाठी. <strong>रिटेल POS</strong> थेट ग्राहकांना विकणाऱ्या दुकाने, घाऊक विक्रेते आणि वितरकांसाठी.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:200ms">
+        <summary>इंटरनेटशिवाय चालतं का?</summary>
+        <p>हो. प्रत्येक प्रॉडक्ट दोन पद्धतींत मिळतं. <strong>ऑफलाइन</strong> एकाच डिव्हाइसवर चालतं आणि डेटा तिथेच साठवला जातो, त्यामुळे कनेक्शन गेलं तरी काम थांबत नाही. <strong>ऑनलाइन</strong> सर्व्हरवर चालतं, त्यामुळे एकच डेटा अनेक डिव्हाइसवर एकाच वेळी उघडतो आणि एखादं डिव्हाइस बंद पडलं तरी टिकतो — त्या पद्धतीसाठी वार्षिक सर्व्हर आणि देखभाल खर्च येतो.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:220ms">
+        <summary>बिलिंगमध्ये GST हाताळला जातो का?</summary>
+        <p>हो. GST आणि कर हाताळणी हा टॉगल आहे, त्यामुळे तो लावून किंवा न लावता बिल करता येतं आणि प्रत्येक व्यवसायासाठी सेटिंग बदलता येते. बिले नेहमीच्या 80mm थर्मल प्रिंटरवर छापली जातात.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:240ms">
+        <summary>Eera, हा AI मेन्यू म्हणजे काय?</summary>
+        <p>Eera is a QR menu with a brain. Rather than scrolling thirty dishes, a guest says what kind of night they are having — "मी डेटवर आहे", "under ₹500", "something spicy" — and Eera reads that intent and answers with the exact three plates from your live menu. It surfaces chef picks, combos and desserts at the right moment, needs no staff training and no reprinting, and plugs straight into TrustLayerr Restaurant. Change a price and every table sees it within the minute.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:260ms">
+        <summary>माझ्या व्यवसायासाठी खास काही बांधता येईल का?</summary>
+        <p>हो — कस्टम डेव्हलपमेंट हा TrustLayerr च्या कामाचा मुख्य भाग आहे, बाजूचं काम नाही. त्यात व्यवसाय व्यवस्थापन सिस्टीम, POS, इन्व्हेंटरी, CRM पद्धतीची साधने, अंतर्गत डॅशबोर्ड, ऑटोमेशन आणि उद्योगानुसार खास अ‍ॅप्स येतात, तसंच सध्याच्या प्रॉडक्टचं कस्टमायझेशनही. ताठर सिस्टीममध्ये तुम्हाला बसवण्याऐवजी तुमच्या कामाच्या पद्धतीशी जुळवून घेणं हा दृष्टिकोन आहे.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:280ms">
+        <summary>वेबसाइट आणि होस्टिंगही तुम्ही सांभाळता का?</summary>
+        <p>हो. TrustLayerr व्यवसाय वेबसाइट, लँडिंग पेज आणि कस्टम वेब अ‍ॅप्स बांधतं, आणि ती तैनात करून सांभाळूही शकतं — VPS सेटअप, डोमेन, Nginx, Node तैनाती, PM2, डेटाबेस आणि SSL. आम्ही जे बांधतो तेच सांभाळतो, त्यामुळे फोन करायला एकच टीम असते.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:300ms">
+        <summary>तुम्ही कुठे आहात, आणि पुण्याबाहेरही काम करता का?</summary>
+        <p>TrustLayerr पुणे, महाराष्ट्र येथे आहे आणि देशभरातील व्यवसायांसोबत काम करतं. ऑफलाइन इन्स्टॉलेशन आणि जागेवरचा सेटअप पुणे व आसपास सर्वात सोयीचा आहे; ऑनलाइन पद्धत मात्र कुठलेही ग्राहक वापरतात.</p>
+      </details>
+
+      <details class="faq-item rv" style="--d:320ms">
+        <summary>माझा सध्याचा डेटा इकडे आणता येईल का?</summary>
+        <p>बहुतेक वेळा हो. बहुतांश व्यवसायांचा डेटा Excel फाइल्समध्ये किंवा जुन्या सिस्टीममध्ये असतो, आणि रिपोर्ट कधीही पुन्हा Excel मध्ये एक्सपोर्ट करता येतात, त्यामुळे तुमचा अकाउंटंट कधीच बाहेर राहत नाही. खरेदीपूर्वी तुमच्या सध्याच्या सेटअपबद्दल आमच्याशी बोला — काय येईल हे आम्ही प्रामाणिकपणे सांगू.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ structured data — mirrors the visible answers above, verbatim in substance -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://trustlayerr.in/#faq",
+  "mainEntity": [
+    {"@type":"Question","name":"TrustLayerr नेमकं काय करतं?","acceptedAnswer":{"@type":"Answer","text":"TrustLayerr लहान आणि मध्यम व्यवसायांसाठी सॉफ्टवेअर बांधतं — रेस्टॉरंट, केटरिंग कंपन्या आणि रिटेलरसाठी तयार सिस्टीम, तसंच कस्टम सॉफ्टवेअर, वेबसाइट, होस्टिंग आणि AI सेवा. उद्देश एकच: कागदी नोंदी, हाताने केलेली गणितं आणि विखुरलेल्या Excel फाइल्स यांच्याऐवजी ऑर्डर, स्टॉक, बिलिंग आणि महसूल ठेवणारी एकच स्क्रीन."}},
+    {"@type":"Question","name":"हे सॉफ्टवेअर कोणत्या व्यवसायांसाठी बांधलं आहे?","acceptedAnswer":{"@type":"Answer","text":"तीन प्रॉडक्ट, प्रत्येक सर्वसाधारण ERP नसून एका व्यवसाय प्रकाराभोवती घडवलेलं. केटरिंग मॅनेजमेंट सॉफ्टवेअर केटरिंग आणि इव्हेंट फूड व्यवसायांसाठी. रेस्टॉरंट ERP / रेस्टॉरंट POS टेबल, पार्सल ऑर्डर आणि स्टॉक ठेवायचं किचन असलेल्या रेस्टॉरंटसाठी. रिटेल POS थेट ग्राहकांना विकणाऱ्या दुकाने, घाऊक विक्रेते आणि वितरकांसाठी."}},
+    {"@type":"Question","name":"इंटरनेटशिवाय चालतं का?","acceptedAnswer":{"@type":"Answer","text":"हो. प्रत्येक प्रॉडक्ट दोन पद्धतींत मिळतं. Offline एकाच डिव्हाइसवर चालतं आणि डेटा तिथेच साठवला जातो, त्यामुळे कनेक्शन गेलं तरी काम थांबत नाही. Online सर्व्हरवर चालतं, त्यामुळे एकच डेटा अनेक डिव्हाइसवर एकाच वेळी उघडतो आणि एखादं डिव्हाइस बंद पडलं तरी टिकतो — त्या पद्धतीसाठी वार्षिक सर्व्हर आणि देखभाल खर्च येतो."}},
+    {"@type":"Question","name":"बिलिंगमध्ये GST हाताळला जातो का?","acceptedAnswer":{"@type":"Answer","text":"हो. GST आणि कर हाताळणी हा टॉगल आहे, त्यामुळे तो लावून किंवा न लावता बिल करता येतं आणि प्रत्येक व्यवसायासाठी सेटिंग बदलता येते. बिले नेहमीच्या 80mm थर्मल प्रिंटरवर छापली जातात."}},
+    {"@type":"Question","name":"Eera, हा AI मेन्यू म्हणजे काय?","acceptedAnswer":{"@type":"Answer","text":"Eera is a QR menu with a brain. Rather than scrolling thirty dishes, a guest says what kind of night they are having — such as being on a date, wanting something under ₹500, or something spicy — and Eera reads that intent and answers with the exact three plates from your live menu. It surfaces chef picks, combos and desserts at the right moment, needs no staff training and no reprinting, and plugs straight into TrustLayerr Restaurant. Change a price and every table sees it within the minute."}},
+    {"@type":"Question","name":"माझ्या व्यवसायासाठी खास काही बांधता येईल का?","acceptedAnswer":{"@type":"Answer","text":"हो — कस्टम डेव्हलपमेंट हा TrustLayerr च्या कामाचा मुख्य भाग आहे, बाजूचं काम नाही. त्यात व्यवसाय व्यवस्थापन सिस्टीम, POS, इन्व्हेंटरी, CRM पद्धतीची साधने, अंतर्गत डॅशबोर्ड, ऑटोमेशन आणि उद्योगानुसार खास अ‍ॅप्स येतात, तसंच सध्याच्या प्रॉडक्टचं कस्टमायझेशनही. ताठर सिस्टीममध्ये तुम्हाला बसवण्याऐवजी तुमच्या कामाच्या पद्धतीशी जुळवून घेणं हा दृष्टिकोन आहे."}},
+    {"@type":"Question","name":"वेबसाइट आणि होस्टिंगही तुम्ही सांभाळता का?","acceptedAnswer":{"@type":"Answer","text":"हो. TrustLayerr व्यवसाय वेबसाइट, लँडिंग पेज आणि कस्टम वेब अ‍ॅप्स बांधतं, आणि ती तैनात करून सांभाळूही शकतं — VPS सेटअप, डोमेन, Nginx, Node तैनाती, PM2, डेटाबेस आणि SSL. आम्ही जे बांधतो तेच सांभाळतो, त्यामुळे फोन करायला एकच टीम असते."}},
+    {"@type":"Question","name":"तुम्ही कुठे आहात, आणि पुण्याबाहेरही काम करता का?","acceptedAnswer":{"@type":"Answer","text":"TrustLayerr पुणे, महाराष्ट्र येथे आहे आणि देशभरातील व्यवसायांसोबत काम करतं. ऑफलाइन इन्स्टॉलेशन आणि जागेवरचा सेटअप पुणे व आसपास सर्वात सोयीचा आहे; ऑनलाइन पद्धत मात्र कुठलेही ग्राहक वापरतात."}},
+    {"@type":"Question","name":"माझा सध्याचा डेटा इकडे आणता येईल का?","acceptedAnswer":{"@type":"Answer","text":"बहुतेक वेळा हो. बहुतांश व्यवसायांचा डेटा Excel फाइल्समध्ये किंवा जुन्या सिस्टीममध्ये असतो, आणि रिपोर्ट कधीही पुन्हा Excel मध्ये एक्सपोर्ट करता येतात, त्यामुळे तुमचा अकाउंटंट कधीच बाहेर राहत नाही. खरेदीपूर्वी तुमच्या सध्याच्या सेटअपबद्दल आमच्याशी बोला — काय येईल हे आम्ही प्रामाणिकपणे सांगू."}}
+  ]
+}
+</script>
+
+<!-- ══════════════  CTA  ══════════════ -->
+<section class="cta sec" id="contact">
+  <div class="cta-mesh"></div>
+  <div class="wrap">
+    <p class="eyebrow rv">तुमचा व्यवसाय पुढच्या टप्प्यावर न्यायला तयार आहात?</p>
+    <h2 class="h2 rv" style="--d:80ms;margin-top:18px">डेमो बुक करा. सॉफ्टवेअर तुमचंच.</h2>
+    <p class="rv" style="--d:160ms">
+      आजच आमच्या कोणत्याही प्रॉडक्टचा डेमो मागवा आणि ते तुम्हाला कसे मदत करू शकतात ते पाहा —
+      कामकाज सुरळीत करा &amp; आणि महसूल वाढवा.
+    </p>
+    <div class="rv" style="--d:240ms;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a href="mailto:TrustLayerr25@gmail.com?subject=Demo%20request" class="btn btn-white btn-lg">आजच सुरुवात करा <span class="arrow">→</span></a>
+      <!-- WhatsApp is usually the first contact an Indian SME buyer reaches for,
+           and the site sells WhatsApp marketing — yet it had no chat link. -->
+      <a href="https://wa.me/919028848497?text=Hi%20TrustLayerr%2C%20I%27d%20like%20a%20demo."
+         class="btn btn-lg" target="_blank" rel="noopener noreferrer"
+         style="border:1.5px solid rgba(255,255,255,.5);color:#fff">WhatsApp वर चॅट करा</a>
+      <a href="tel:+919028848497" class="btn btn-lg" style="border:1.5px solid rgba(255,255,255,.5);color:#fff">+91 9028 8484 97</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════  FOOTER  ══════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-col">
+        <a href="#top" class="logo" style="margin-bottom:16px">TrustLayerr</a>
+        <p style="max-width:34ch">स्मार्ट तंत्रज्ञान हीच आधुनिक व्यवसायाच्या यशामागची खरी ताकद आहे.</p>
+      </div>
+      <div class="f-col">
+        <h2 class="f-h">उत्पादने</h2>
+        <a href="/mr/products/restaurant-pos/">रेस्टॉरंट POS</a>
+        <a href="/mr/products/catering-pos/">केटरिंग सॉफ्टवेअर</a>
+        <a href="/mr/products/retail-pos/">रिटेल POS</a>
+        <a href="/mr/products/eera-ai-menu/">Eera AI मेन्यू</a>
+      </div>
+      <div class="f-col">
+        <h2 class="f-h">संपर्क</h2>
+        <p>पुणे, महाराष्ट्र, भारत</p>
+        <a href="mailto:TrustLayerr25@gmail.com">TrustLayerr25@gmail.com</a>
+        <a href="tel:+919028848497">+91 9028 8484 97</a>
+        <a href="https://wa.me/919028848497" target="_blank" rel="noopener noreferrer">आम्हाला WhatsApp करा</a>
+        <a href="https://www.instagram.com/trustlayerr/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61575499412275" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.linkedin.com/in/trustlayerr-undefined-106724431/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <div class="f-col">
+        <h2 class="f-h">कंपनी</h2>
+        <a href="/mr/about/">आमच्याविषयी</a>
+        <a href="/mr/services/">सेवा</a>
+        <a href="/mr/privacy-policy/">गोपनीयता धोरण</a>
+        <a href="/mr/terms/">सेवा अटी</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 TRUSTLAYERR · सर्व हक्क राखीव</span>
+      <span>पुण्यात घडवलेलं 🇮🇳</span>
+    </div>
+  </div>
+</footer>
+
+<!-- shared chrome first, exactly as when both blocks were one inline script -->
+<script src="/assets/js/site.js?v=55b1afe4"></script>
+<script>
+/* ═════════════  CINEMATIC HERO — video backdrop, scroll-staged copy  ═════════════
+   The backdrop used to be 286 stills scrubbed by scroll position: 32.7MB of
+   frames, a hand-rolled cover-fit, and mirrored blur bands to fill a 16:9 frame
+   on a 9:19.5 phone. It is now the source film itself at 2.45MB, playing on its
+   own clock, with object-fit doing the crop. Scroll drives only the copy. */
+(function(){
+  const sec = document.getElementById('cine');
+  const vid = document.getElementById('heroVid');
+  const hq  = document.getElementById('heroVidHq');   /* may be absent; all uses guard */
+  if(!sec || !vid) return;
+
+  const loadEl = document.getElementById('cineLoad');
+  const stages = [...sec.querySelectorAll('.stage')].map(el=>({
+    el, from:parseFloat(el.dataset.from), to:parseFloat(el.dataset.to)
+  }));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let revealed = false;
+
+  /* the page preloader sits on top of all this, so tell it where we are */
+  function signal(name,flag,detail){
+    window[flag]=true;
+    document.dispatchEvent(new CustomEvent(name,{detail}));
+  }
+
+  const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+
+  function progress(){
+    const span=sec.offsetHeight-innerHeight;
+    if(span<=0) return 0;
+    return clamp(-sec.getBoundingClientRect().top/span, 0, 1);
+  }
+
+  function paintStages(p){
+    for(const s of stages){
+      s.el.classList.toggle('on', p>=s.from && p<s.to);
+    }
+    sec.classList.toggle('moved', p>0.03);
+  }
+
+  function onScroll(){
+    paintStages(progress());
+  }
+
+  /* ── boot ── */
+  function ready(){
+    if(revealed) return;
+    revealed=true;
+    if(loadEl){ loadEl.classList.add('done'); setTimeout(()=>loadEl.remove(),900); }
+    sec.dataset.ready='1';
+    signal('hero:ready','__heroRevealed');
+    signal('hero:complete','__heroComplete');
+  }
+
+  if(reduce){
+    /* No autoplay under reduced motion — the poster is a still of the same
+       film, so the hero still reads, and every stage of copy is shown at once
+       instead of being gated behind a scroll animation. */
+    sec.classList.add('still');
+    stages.forEach(s=>s.el.classList.add('on'));
+    try{ vid.removeAttribute('autoplay'); vid.pause(); }catch(e){}
+    /* nothing is playing, so never spend 6.6MB on a higher-quality still */
+    if(hq) hq.remove();
+    ready();
+  }else{
+    /* Autoplay is a request, not a guarantee — iOS Low Power Mode and some data
+       savers refuse it. The poster is already painted underneath, so a refusal
+       degrades to a still hero rather than a blank one. */
+    /* whichever tier is currently on screen */
+    let active = vid;
+    const playable = v => v && (v.currentSrc || v.src || v.querySelector('source'));
+    const kick = ()=>{
+      if(!playable(active)) return;
+      const p=active.play(); if(p&&p.catch) p.catch(()=>{});
+    };
+    if(vid.readyState>=2) kick();
+    vid.addEventListener('loadeddata', kick, {once:true});
+    vid.addEventListener('canplay', ready, {once:true});
+    vid.addEventListener('error', ready, {once:true});   /* never trap the loader */
+    setTimeout(ready, 6000);
+
+    /* ── quality upgrade ──────────────────────────────────────────────────
+       The light tier (2.45MB) is what makes the hero appear fast, so nothing
+       about the heavier one may compete with it. The HQ file is only attached
+       once the page has finished loading AND the browser reports itself idle,
+       and it swaps in only when it can play through without stalling — at the
+       same playhead, cross-faded, so there is no jump and no second start. */
+    const HQ_SRC='/assets/video/hero-hq.mp4';
+    let upgraded=false;
+
+    function shouldUpgrade(){
+      if(!hq || upgraded) return false;
+      const c=navigator.connection;
+      if(c){
+        if(c.saveData) return false;                        /* respect Data Saver */
+        if(/2g/.test(c.effectiveType||'')) return false;    /* 2g and slow-2g */
+      }
+      return true;
+    }
+
+    function upgrade(){
+      if(!shouldUpgrade()) return;
+      upgraded=true;
+      hq.preload='auto';
+      hq.src=HQ_SRC;
+
+      hq.addEventListener('canplaythrough', ()=>{
+        let swapped=false;
+        const sync=()=>{ try{ hq.currentTime = vid.currentTime % (hq.duration||1); }catch(e){} };
+
+        const swap=()=>{
+          if(swapped) return; swapped=true;
+          /* Re-sync at the last possible moment. The first seek only warms the
+             decoder — the light tier keeps playing throughout it, so syncing
+             once up front lands the swap a second or so behind and the film
+             visibly jump-cuts. This second assignment is against already
+             buffered data, so it resolves in a frame or two. */
+          sync();
+          const p=hq.play();
+          if(p&&p.catch){ p.catch(()=>{}); }
+          hq.classList.add('on');
+          active=hq;
+          sec.dataset.quality='high';
+          /* let the cross-fade finish before stopping the tier underneath */
+          setTimeout(()=>{ try{ vid.pause(); }catch(e){} }, 800);
+        };
+
+        sync();                                /* warm the seek */
+        hq.addEventListener('seeked', swap, {once:true});
+        setTimeout(swap, 400);                 /* seeked can be silent; don't hang */
+      }, {once:true});
+
+      /* a failed upgrade is a non-event — the light tier just keeps playing */
+      hq.addEventListener('error', ()=>{ hq.removeAttribute('src'); }, {once:true});
+    }
+
+    /* wait for load, then for genuine idle time */
+    const scheduleUpgrade=()=>{
+      if('requestIdleCallback' in window) requestIdleCallback(upgrade,{timeout:4000});
+      else setTimeout(upgrade,2500);
+    };
+    if(document.readyState==='complete') scheduleUpgrade();
+    else addEventListener('load', scheduleUpgrade, {once:true});
+
+    /* Don't burn battery decoding video the visitor can't see. */
+    const pauseAll=()=>{ [vid,hq].forEach(v=>{ try{ v && v.pause(); }catch(e){} }); };
+    document.addEventListener('visibilitychange', ()=>{
+      if(document.hidden) pauseAll(); else kick();
+    });
+    const io=new IntersectionObserver(es=>{
+      es.forEach(e=>{ if(e.isIntersecting) kick(); else pauseAll(); });
+    },{threshold:0.01});
+    io.observe(sec);
+
+    addEventListener('scroll', onScroll, {passive:true});
+    addEventListener('resize', onScroll, {passive:true});
+    addEventListener('orientationchange', onScroll, {passive:true});
+    onScroll();
+  }
+})();
+
+/* ─────────────  animated counters  ───────────── */
+const fmtIN=n=>n.toLocaleString('en-IN');
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  const el=e.target, to=+el.dataset.to, ind=el.dataset.fmt==='in';
+  const t0=performance.now(), dur=1500;
+  const step=t=>{
+    const p=Math.min((t-t0)/dur,1), v=Math.round(to*(1-Math.pow(1-p,3)));
+    el.textContent = ind?fmtIN(v):v;
+    if(p<1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step); cio.unobserve(el);
+},{}),{threshold:.4});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+
+/* ─────────────  bars / donuts on view  ───────────── */
+const gio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  e.target.querySelectorAll('.chart i').forEach(b=>b.style.height=b.dataset.h+'%');
+  e.target.querySelectorAll('.bar>i').forEach(b=>b.style.width=b.dataset.w+'%');
+  e.target.querySelectorAll('.donut .fg').forEach(c=>c.style.strokeDashoffset=c.dataset.off);
+  gio.unobserve(e.target);
+},{}),{threshold:.3});
+document.querySelectorAll('.dash,.panel').forEach(el=>gio.observe(el));
+
+/* ─────────────  card spotlight  ───────────── */
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',ev=>{
+    const r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(ev.clientX-r.left)+'px');
+    c.style.setProperty('--my',(ev.clientY-r.top)+'px');
+  });
+});
+
+/* ═════════════  EERA — live AI menu demo  ═════════════ */
+const MENU = {
+  date:{
+    q:"मी डेटवर आहे",
+    a:"बस, एवढं पुरे. वाटून खाण्यासारखं काहीतरी, थोडं रिच, आणि शेवटी चॉकलेट. मी हीच ऑर्डर पाठवली असती:",
+    d:[
+      {e:'🍱',n:'डेट नाइट',s:'वागयू बर्गर + ट्रफल फ्राईज + 2 ओरिओ फ्रीकशेक',p:'₹1,999',t:'20 मिनिटे',tags:[['शेफची निवड','hot'],['4.9','']]},
+      {e:'🍝',n:'लॉब्स्टर थर्मिडोर पास्ता',s:'ताजा मेन लॉब्स्टर, ग्रुयेर क्रीम, हाताने बनवलेली फेटुचिनी',p:'₹1,899',t:'25 मिनिटे',tags:[['शेफची निवड','hot'],['4.8','']]},
+      {e:'🍰',n:'चॉकलेट लाव्हा केक',s:'आतून वितळलेला गाभा, व्हॅनिला बीन आइस्क्रीम, रासबेरी कुली',p:'₹449',t:'10 मिनिटे',tags:[['शाकाहारी','veg'],['4.9','']]}
+    ],
+    end:"एकूण ₹4,347 · साधारण 25 मिनिटांत तयार. डेझर्ट नंतरसाठी थांबवू का?"
+  },
+  spicy:{
+    q:"काहीतरी झणझणीत",
+    a:"तिखटपणा — सुखद ते बेफाम या पट्ट्यात. इथून सुरुवात करा:",
+    d:[
+      {e:'🍟',n:'पेरी पेरी फ्राईज',s:'कुरकुरीत सोनेरी फ्राईज, खास पेरी पेरी मसाल्यात परतलेले',p:'₹249',t:'8 मिनिटे',tags:[['शाकाहारी','veg'],['बेस्टसेलर','']]},
+      {e:'🍕',n:'पेपरोनी फीस्ट',s:'डबल पेपरोनी, मोझरेला, ऑरेगॅनो, चिली फ्लेक्स',p:'₹799',t:'16 मिनिटे',tags:[['बेस्टसेलर',''],['4.7','']]},
+      {e:'🌯',n:'चिकन शवरमा रॅप',s:'मुरवलेलं चिकन, लसूण सॉस, लोणची, आत फ्राईज',p:'₹399',t:'10 मिनिटे',tags:[['बेस्टसेलर',''],['4.6','']]}
+    ],
+    end:"मँगो लस्सी (₹249) ही आग छान विझवते. घालू का?"
+  },
+  budget:{
+    q:"₹500 च्या आत",
+    a:"₹500 च्या आतलं, ज्यासाठी लोक खरोखर पुन्हा येतात ते सगळं:",
+    d:[
+      {e:'🍔',n:'क्लासिक स्मॅश बर्गर',s:'डबल स्मॅश पॅटी, अमेरिकन चीज, सीक्रेट सॉस, लोणची',p:'₹499',t:'12 मिनिटे',tags:[['बेस्टसेलर',''],['4.7','']]},
+      {e:'🌯',n:'फलाफेल रॅप',s:'कुरकुरीत फलाफेल, तहिनी, सॅलड, लोणच्यातले सलगम',p:'₹349',t:'10 मिनिटे',tags:[['शाकाहारी','veg'],['4.5','']]},
+      {e:'🍟',n:'पेरी पेरी फ्राईज',s:'कुरकुरीत सोनेरी फ्राईज, खास पेरी पेरी मसाल्यात परतलेले',p:'₹249',t:'8 मिनिटे',tags:[['शाकाहारी','veg'],['4.5','']]}
+    ],
+    end:"किंवा ₹699 चा बर्गर कॉम्बो — बर्गर, फ्राईज आणि एक ड्रिंक. ₹49 ने जास्त फायद्याचं."
+  },
+  popular:{
+    q:"What's most popular?",
+    a:"आत्ता सगळ्यांना काय हवंसं वाटतंय, क्रमाने:",
+    d:[
+      {e:'🍔',n:'वागयू ट्रफल बर्गर',s:'A5 वागयू पॅटी, ब्लॅक ट्रफल आयोली, मुरलेलं चेडर, ब्रिओश बन',p:'₹1,299',t:'18 मिनिटे',tags:[['बेस्टसेलर',''],['शेफची निवड','hot']]},
+      {e:'🍕',n:'मार्गेरिटा पिझ्झा',s:'सान मार्झानो टोमॅटो, ताजं मोझरेला, तुळस, ऑलिव्ह ऑइल',p:'₹599',t:'15 मिनिटे',tags:[['शाकाहारी','veg'],['4.6','']]},
+      {e:'🥤',n:'ओरिओ फ्रीकशेक',s:'क्रीमी व्हॅनिला, ओरिओचे तुकडे, व्हिप्ड क्रीम, चॉकलेटची धार',p:'₹399',t:'5 मिनिटे',tags:[['शाकाहारी','veg'],['4.8','']]}
+    ],
+    end:"या महिन्यात वागयूने मेन्यूवरच्या सगळ्यांना मागे टाकलंय. स्पर्धाच नाही."
+  },
+  veg:{
+    q:"शाकाहारी निवड",
+    a:"शेफ अँटोनीच्या मेन्यूची शाकाहारी बाजू — यातलं काहीही उरकून टाकलेलं नाही:",
+    d:[
+      {e:'🍝',n:'ट्रफल मशरूम रिसोटो',s:'आर्बोरिओ तांदूळ, रानटी मशरूम, व्हाइट ट्रफल ऑइल, पार्मेझान क्रिस्प',p:'₹999',t:'22 मिनिटे',tags:[['शाकाहारी','veg'],['शेफची निवड','hot']]},
+      {e:'🍕',n:'क्वात्रो फोर्माजी',s:'मोझरेला, गॉर्गोन्झोला, पार्मेझान, फोंटिना, मधाची धार',p:'₹899',t:'17 मिनिटे',tags:[['शाकाहारी','veg'],['4.5','']]},
+      {e:'🍔',n:'पोर्टोबेलो मशरूम बर्गर',s:'ग्रिल्ड पोर्टोबेलो, बकरीचं चीज, कॅरॅमलाइज्ड कांदा, अरुगुला',p:'₹549',t:'15 मिनिटे',tags:[['शाकाहारी','veg'],['4.6','']]}
+    ],
+    end:"वाटून खाणार असाल तर पिझ्झा फीस्ट (₹999) दोघांना पुरतो."
+  },
+  hurry:{
+    q:"मला घाई आहे",
+    a:"किचनमधून सर्वात लवकर येणारे पदार्थ — सगळे 10 मिनिटांत तुमच्या टेबलवर:",
+    d:[
+      {e:'🥤',n:'ओरिओ फ्रीकशेक',s:'क्रीमी व्हॅनिला, ओरिओचे तुकडे, व्हिप्ड क्रीम, चॉकलेटची धार',p:'₹399',t:'5 मिनिटे',tags:[['5 MIN','hot'],['4.8','']]},
+      {e:'🍟',n:'पेरी पेरी फ्राईज',s:'कुरकुरीत सोनेरी फ्राईज, खास पेरी पेरी मसाल्यात परतलेले',p:'₹249',t:'8 मिनिटे',tags:[['8 MIN','hot'],['शाकाहारी','veg']]},
+      {e:'🌯',n:'चिकन शवरमा रॅप',s:'मुरवलेलं चिकन, लसूण सॉस, लोणची, आत फ्राईज',p:'₹399',t:'10 मिनिटे',tags:[['10 MIN','hot'],['4.6','']]}
+    ],
+    end:"हे तीन किचन 10 मिनिटांत ताटात देतं. आज पिझ्झा नको — किमान 15 मिनिटे लागतील."
+  }
+};
+
+const stream=document.getElementById('stream');
+const cartN=document.getElementById('cartN');
+let busy=false, timers=[];
+
+const el=(cls,html)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=html;return d;};
+const wait=ms=>new Promise(r=>timers.push(setTimeout(r,ms)));
+
+function dishCard(d){
+  const tags=d.tags.map(([t,c])=>`<span class="tag ${c}">${t}</span>`).join('');
+  return el('dish',`
+    <span class="emo">${d.e}</span>
+    <div style="min-width:0">
+      <b>${d.n}</b><small>${d.s}</small>
+      <div class="tags">${tags}</div>
+    </div>
+    <div class="price"><b>${d.p}</b><small>${d.t}</small></div>`);
+}
+
+async function run(key,typeIt){
+  if(busy) return; busy=true;
+  timers.forEach(clearTimeout); timers=[];
+  const m=MENU[key];
+  stream.innerHTML='';
+  cartN.textContent='0';
+
+  stream.appendChild(el('bub me',m.q));
+  await wait(450);
+
+  const t=el('typing','<i></i><i></i><i></i>');
+  stream.appendChild(t); await wait(950); t.remove();
+
+  stream.appendChild(el('bub ai',m.a));
+  await wait(420);
+
+  for(let i=0;i<m.d.length;i++){
+    stream.appendChild(dishCard(m.d[i]));
+    cartN.textContent=i+1;
+    await wait(340);
+  }
+  await wait(300);
+  stream.appendChild(el('bub ai',m.end));
+  busy=false;
+}
+
+document.querySelectorAll('.mood').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.mood').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    run(b.dataset.k);
+  });
+});
+
+/* autostart when scrolled into view */
+const eio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){
+    const first=document.querySelector('.mood[data-k="date"]');
+    first.classList.add('active'); run('date');
+    eio.unobserve(e.target);
+  }
+}),{threshold:.35});
+eio.observe(document.getElementById('eera'));
+</script>
+</body>
+</html>

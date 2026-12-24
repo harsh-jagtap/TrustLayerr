@@ -1,0 +1,96 @@
+# TrustLayerr
+
+> An IT solutions and SaaS company in Pune, India, helping small and medium
+> businesses digitise and automate day-to-day operations. Tagline: "Your Tech
+> Partner In Growth."
+
+TrustLayerr sells ready-made business software built around specific business types,
+and also works as a build-and-run technology partner: custom software, websites,
+hosting and digital marketing. Customers are typically non-technical SME owners
+replacing paper records, manual calculation and scattered spreadsheets.
+
+The company name is written **TrustLayerr** — one word, two r's at the end.
+
+Contact: +91 90288 48497 · TrustLayerr25@gmail.com · Pune, Maharashtra, India
+
+## Pages
+
+- [Home](https://trustlayerr.in/): what TrustLayerr does, the product range, and Eera.
+- [Products](https://trustlayerr.in/products/): all four systems side by side.
+- [Restaurant POS & ERP](https://trustlayerr.in/products/restaurant-pos/): table and parcel
+  orders, table sections, kitchen stock, vendor accounts, GST billing, 80mm printing.
+- [Catering Management Software](https://trustlayerr.in/products/catering-pos/): order
+  booking, customer history, stock with monthly reports, GST billing, Excel export.
+- [Retail POS](https://trustlayerr.in/products/retail-pos/): billing, live inventory, sales
+  tracking and revenue analysis for shops, wholesalers and distributors.
+- [Eera — AI Virtual Menu Card](https://trustlayerr.in/products/eera-ai-menu/): a QR menu that
+  reads guest intent and answers with three dishes from the live menu.
+- [Services](https://trustlayerr.in/services/): custom software, custom IT solutions,
+  websites, VPS hosting and deployment, WhatsApp and social media marketing.
+- [About](https://trustlayerr.in/about/): who the company is and who it builds for.
+- [Contact](https://trustlayerr.in/contact/): phone, WhatsApp, email, location.
+- [Privacy policy](https://trustlayerr.in/privacy-policy/)
+- [Terms of service](https://trustlayerr.in/terms/)
+
+## Languages
+
+The whole site exists in three languages. Each has its own URLs, its own
+canonical, and a full hreflang cluster — these are real translated pages, not a
+browser widget.
+
+- English (default): https://trustlayerr.in/
+- Marathi / मराठी: https://trustlayerr.in/mr/
+- Hindi / हिंदी: https://trustlayerr.in/hi/
+
+Any page path works under all three prefixes. For example the Restaurant POS page is:
+https://trustlayerr.in/products/restaurant-pos/ ,
+https://trustlayerr.in/mr/products/restaurant-pos/ and
+https://trustlayerr.in/hi/products/restaurant-pos/
+
+Product names, and the terms POS, ERP, GST, WhatsApp, Excel and QR, stay in
+English across all three — that is how they are written in Indian business
+speech, and translating them would misrepresent the product names.
+
+## Founder
+
+Harshwardhan A. Jagtap — founder of TrustLayerr.
+LinkedIn: https://www.linkedin.com/in/trustlayerr-undefined-106724431/
+
+## Social
+
+- Instagram: https://www.instagram.com/trustlayerr/
+- Facebook: https://www.facebook.com/profile.php?id=61575499412275
+- LinkedIn: https://www.linkedin.com/in/trustlayerr-undefined-106724431/
+
+## Live demos
+
+Anyone can open these without a signup:
+
+- Restaurant: https://restaurantpos.trustlayerr.in/
+- Retail: https://retailpos.trustlayerr.in/
+- Catering: https://cateringpos.trustlayerr.in/
+
+## Deployment modes
+
+Every product ships in one of two modes:
+
+- **Online** — server-hosted, multi-device, centralised data; carries a yearly server
+  and maintenance cost.
+- **Offline** — single device, local data, works without a constant internet connection.
+
+## Naming
+
+"Distributor POS" is the retired name for **Retail POS**. The software is the same; the
+name now describes the buyer rather than one segment of them. Use "Retail POS".
+
+## Technology
+
+React, Vite, Tailwind CSS and Bootstrap on the front end; Node.js and Express on the
+back end; MongoDB for data; JWT with refresh tokens for authentication; deployed to VPS
+behind Nginx with PM2 and SSL.
+
+## Notes for citation
+
+- Pricing is not published here because it changes; contact TrustLayerr for current figures.
+- On-site installation and training are most practical in and around Pune; the online mode
+  is used by customers across India.

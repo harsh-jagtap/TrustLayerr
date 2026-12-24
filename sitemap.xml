@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Every URL lists its language alternates, so the three trees are read as
+     one cluster rather than as duplicate content. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://trustlayerr.in/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/products/restaurant-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/products/restaurant-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/products/restaurant-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/restaurant-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/products/catering-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/catering-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/products/catering-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/catering-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/products/catering-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/catering-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/catering-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/products/retail-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/retail-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/products/retail-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/retail-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/products/retail-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/retail-pos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/retail-pos/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/products/eera-ai-menu/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/products/eera-ai-menu/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/products/eera-ai-menu/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/products/eera-ai-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/products/eera-ai-menu/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/services/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/services/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/services/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/services/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/services/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/services/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/services/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/services/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/services/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/about/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/about/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/about/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/about/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/about/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/about/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/about/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/about/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/about/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/contact/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/contact/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/contact/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/contact/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/contact/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/contact/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/privacy-policy/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/privacy-policy/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/privacy-policy/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+  <url>
+    <loc>https://trustlayerr.in/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/terms/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/terms/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/mr/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/terms/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/terms/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://trustlayerr.in/hi/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://trustlayerr.in/terms/"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://trustlayerr.in/mr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://trustlayerr.in/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trustlayerr.in/terms/"/>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+</urlset>
